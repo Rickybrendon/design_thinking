@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
+<rect width="720" height="1280" fill="#f7f7fa"/>
+<rect x="22" y="18" width="676" height="1244" rx="42" fill="#fff" stroke="#222" stroke-width="5"/>
+<text x="70" y="78" font-family="Arial" font-size="25" fill="#222">9:41</text>
+<text x="650" y="78" text-anchor="end" font-family="Arial" font-size="22" fill="#222">● ● ●</text>
+<line x1="40" y1="104" x2="680" y2="104" stroke="#bbb" stroke-width="2"/>
+<text x="64" y="166" font-family="Arial" font-size="32" font-weight="bold" fill="#222">Encontrar avisos</text>
+<text x="64" y="204" font-family="Arial" font-size="18" fill="#555">Busca e filtros — alternativa B</text>
+
+<rect x="64" y="240" width="590" height="62" rx="14" fill="#fff" stroke="#222" stroke-width="3"/><circle cx="91" cy="270" r="10" fill="none" stroke="#555" stroke-width="3"/><line x1="99" y1="278" x2="108" y2="287" stroke="#555" stroke-width="3"/><text x="126" y="280" font-family="Arial" font-size="20" fill="#666">Digite palavras-chave</text>
+<rect x="64" y="340" width="280" height="60" rx="14" fill="#eee" stroke="#222" stroke-width="3"/><text x="204.0" y="378" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#222">Categoria</text>
+<rect x="64" y="420" width="280" height="60" rx="14" fill="#eee" stroke="#222" stroke-width="3"/><text x="204.0" y="458" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#222">Período</text>
+<rect x="64" y="520" width="590" height="60" rx="14" fill="#eee" stroke="#222" stroke-width="3"/><text x="359.0" y="558" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#222">Aplicar filtros</text>
+<rect x="64" y="620" width="590" height="76" rx="12" fill="#fff" stroke="#555" stroke-width="2"/><circle cx="96" cy="658" r="15" fill="#eee" stroke="#555" stroke-width="2"/><text x="129" y="665" font-family="Arial" font-size="20" fill="#222">Resultado (exemplo)</text><text x="626" y="665" text-anchor="end" font-family="Arial" font-size="24" fill="#555">›</text>
+<rect x="64" y="720" width="590" height="76" rx="12" fill="#fff" stroke="#555" stroke-width="2"/><circle cx="96" cy="758" r="15" fill="#eee" stroke="#555" stroke-width="2"/><text x="129" y="765" font-family="Arial" font-size="20" fill="#222">Resultado (exemplo)</text><text x="626" y="765" text-anchor="end" font-family="Arial" font-size="24" fill="#555">›</text>
+<rect x="64" y="820" width="590" height="60" rx="14" fill="#eee" stroke="#222" stroke-width="3"/><text x="359.0" y="858" text-anchor="middle" font-family="Arial" font-size="21" font-weight="bold" fill="#222">Limpar filtros</text>
+<line x1="45" y1="1150" x2="675" y2="1150" stroke="#aaa" stroke-width="2"/>
+<text x="110" y="1195" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">⌂ Início</text>
+<text x="275" y="1195" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">▦ Agenda</text>
+<text x="445" y="1195" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">▤ Avisos</text>
+<text x="605" y="1195" text-anchor="middle" font-family="Arial" font-size="18" fill="#222">☰ Menu</text>
+<text x="360" y="1235" text-anchor="middle" font-family="Arial" font-size="14" fill="#777">Esboço de baixa fidelidade — sem interação</text>
+</svg>

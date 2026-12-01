@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="360" viewBox="0 0 520 360">
+<rect width="520" height="360" rx="24" fill="#e6ddfa"/>
+<circle cx="170" cy="150" r="86" fill="#fff" opacity=".75"/>
+<path d="M92 304 Q100 220 170 220 Q240 220 248 304Z" fill="#4b4b62"/>
+<circle cx="170" cy="145" r="57" fill="#d9a47f"/>
+<path d="M114 145 Q106 72 169 72 Q236 72 225 155 Q205 113 170 111 Q137 113 114 145Z" fill="#4b4b62"/>
+<circle cx="151" cy="145" r="5" fill="#222"/><circle cx="190" cy="145" r="5" fill="#222"/>
+<path d="M154 174 Q170 186 187 174" stroke="#7e4242" stroke-width="4" fill="none" stroke-linecap="round"/>
+<text x="285" y="145" font-family="Arial" font-size="25" font-weight="bold" fill="#252535">Perfil provisório 3</text>
+<text x="285" y="185" font-family="Arial" font-size="18" fill="#45455a">Ilustração genérica</text>
+<text x="285" y="220" font-family="Arial" font-size="16" fill="#45455a">Substituir/ajustar após</text>
+<text x="285" y="245" font-family="Arial" font-size="16" fill="#45455a">a validação da persona.</text>
+</svg>
