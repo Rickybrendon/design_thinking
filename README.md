@@ -68,7 +68,7 @@ Os registros da realização das atividades deverão ser armazenados nas pastas 
 
 Os registros devem preservar a identidade dos participantes. Nenhum resultado de entrevista ou pesquisa deve ser criado sem coleta real.
 
-## 7. Métodos e artefatos previstos
+## .Métodos e artefatos previstos
 
 | Etapa | Atividade/artefato | Situação inicial |
 |---|---|---|
@@ -82,16 +82,43 @@ Os registros devem preservar a identidade dos participantes. Nenhum resultado de
 | Ideação | MoLIC | Modelo inicial de conversação; revisar após validação |
 | Prototipação | Cinco ou mais sketches | Esboços iniciais estáticos; revisar com achados |
 
-## 8. Ferramentas
+| Etapa | Artefatos | Acesso |
+| :---: | :--- | :---: |
+| 01 | Imersão: briefing, Matriz CSD e pesquisa com usuários | [Acessar](./Design-IHC/01-imersao) |
+| 02 | Ideação: personas, metamensagem, mapa de objetivos, HTAs e MoLIC | [Acessar](./Design-IHC/02-ideacao) |
+| 03 | Prototipação: sketches de baixa fidelidade | [Acessar](./Design-IHC/03-prototipacao) |
+
+## . Ferramentas
 
 - GitHub: versionamento e organização da documentação.
-- Google Forms ou ferramenta equivalente: coleta opcional da pesquisa com estudantes.
-- diagrams.net (Draw.io): edição de diagramas, quando necessário.
+- Google Forms ou ferramenta equivalente: coleta da pesquisa.
+- diagrams.net (Draw.io): edição de diagramas.
 - Ferramenta de prototipação escolhida pela equipe: [PREENCHER].
 - Editor Markdown: documentação dos artefatos.
 
 Registrar apenas as ferramentas realmente utilizadas.
 
-## 9. Declaração de uso de Inteligência Artificial
+## 👥 Integrantes
 
-A equipe utilizou o ChatGPT como apoio à organização inicial da documentação, elaboração de versões preliminares dos roteiros e estruturação de ideias para diagramas e esboços. A IA não foi utilizada para inventar entrevistas, respostas, resultados de pesquisa ou evidências. Os integrantes devem revisar, validar e ajustar todos os materiais, registrar eventuais usos adicionais e assumir a responsabilidade pelo conteúdo final.
+| Integrante |
+| :--- | 
+| **Douglas Siqueira da Silva** | 
+| **Ebler Araujo Pessoa** | 
+| **Rick Brendon** | 
+
+
+---
+
+## 📝 Observações Gerais
+
+- Todo o material está organizado por trabalho e por etapa, nas pastas indicadas acima.
+- Os dados coletados com participantes foram tratados exclusivamente para fins acadêmicos, preservando a identidade dos envolvidos.
+- A ata de participação da equipe do TP2 foi entregue separadamente, em PDF, pelo Google Classroom.
+
+---
+
+## 🤖 Declaração de Uso de IA
+
+A equipe utilizou as ferramentas de Inteligência Artificial **Gemini (Google)** e **Claude (Anthropic)** como suporte auxiliar no desenvolvimento do Trabalho Prático 2 (TP2), exclusivamente para revisão ortográfica, formatação em Markdown, organização das atas, transcrição e síntese de entrevistas e consulta sobre conceitos teóricos de Interação Humano-Computador (IHC).
+
+Ressaltamos que a coleta de dados em campo, a análise dos problemas identificados, a definição dos requisitos e a elaboração e validação dos artefatos de design (Personas, Mapas de Objetivos, HTA, MoLIC e Sketches) foram realizadas integralmente pelos integrantes da equipe.
