@@ -1,28 +1,15 @@
 # 1. Briefing com o cliente — Campus em Dia
 
-**Instituição/contexto:** UFAM — Instituto de Ciências Exatas e Tecnologia (ICET)  
-**Disciplina:** Interação Humano-Computador — TP2  
-**Professor:** Prof. Dr. Andrey Rodrigues
+## 1. Dados da reunião
+- **Data(s) e formato:** 09/11/2026 — Presencial (Itacoatiara - AM).
+- **Representante do cliente:** Potencial locador de equipamentos (Homem, 34 anos, eletricista autônomo com acervo de aproximadamente 1.000 ferramentas e maquinários).
+- **Integrantes da equipe presentes:** Kevily da Silva Oliveira.
 
-> **Status:** roteiro preparado. A reunião ainda deve ser realizada. Não preencher respostas antecipadamente.
-
-## 1. Objetivo
+## . Objetivo
 
 Compreender a demanda inicial e o contexto do acesso dos estudantes às informações acadêmicas e aos serviços universitários. A conversa deve investigar o problema antes de definir funcionalidades ou decisões de interface.
 
-## 2. Quem convidar
-
-Uma pessoa que represente ou conheça os processos da comunidade acadêmica, por exemplo: coordenação, secretaria acadêmica, docente com atuação ligada ao atendimento ou representante estudantil. Registrar a função, não divulgar a identidade sem autorização.
-
-## 3. Fala de abertura — ler ao iniciar
-
-> Boa tarde! Primeiramente, agradecemos por disponibilizar um pouco do seu tempo para conversar conosco. Somos estudantes do Instituto de Ciências Exatas e Tecnologia da Universidade Federal do Amazonas e estamos desenvolvendo um trabalho para a disciplina Interação Humano-Computador, orientado pelo professor Andrey Rodrigues.
->
-> Nosso projeto se chama Campus em Dia. Neste momento, queremos investigar como os estudantes acessam informações acadêmicas, comunicados, datas importantes e orientações sobre serviços universitários. Ainda não estamos apresentando um aplicativo pronto nem afirmando que já conhecemos os problemas. Queremos ouvir sua experiência para compreender o contexto antes de propor uma solução.
->
-> As informações serão utilizadas para fins acadêmicos e a identidade será preservada na documentação. A participação é voluntária. Qualquer gravação ou fotografia somente será realizada se houver autorização específica. Podemos começar?
-
-## 4. Identificação da reunião
+## . Identificação da reunião
 
 | Campo | Registro |
 |---|---|
@@ -38,97 +25,77 @@ Uma pessoa que represente ou conheça os processos da comunidade acadêmica, por
 | Autorização para fotografia | [SIM/NÃO — registrar consentimento] |
 
 ## 5. Perguntas — condução da conversa
+As perguntas abaixo foram conduzidas de forma aberta e não diretiva, cobrindo os 8 tópicos de alinhamento do briefing para compreender a rotina, o gerenciamento de recursos e as dificuldades enfrentados na universidade:
 
-### Bloco A — demanda inicial
+## BLOCO A — Como as informações chegam aos estudantes?
 
-**Pergunta 1.** Como as informações acadêmicas são divulgadas atualmente aos estudantes?
+**1. Como os estudantes ficam sabendo das informações importantes da universidade?**
 
-**Complemento, se necessário:** Quais canais são utilizados com mais frequência, como e-mail, sistemas, redes sociais, murais ou mensagens?
+*Complemento:* Essas informações são divulgadas por WhatsApp, e-mail, redes sociais, site, murais ou outros meios?
 
-**Pergunta 2.** Na sua percepção, em quais situações os estudantes precisam procurar informações em mais de um lugar?
+**2. Os estudantes precisam procurar informações em vários lugares diferentes?**
 
-**Complemento:** Poderia descrever um exemplo recente, sem identificar o estudante?
+*Complemento:* Você poderia dar um exemplo de uma situação em que isso acontece?
 
-### Bloco B — público envolvido
+## BLOCO B — Quem utiliza esses serviços?
 
-**Pergunta 3.** Quais grupos da comunidade acadêmica são mais envolvidos nesses processos de comunicação e acesso a serviços?
+**3. Quais pessoas mais precisam dessas informações e serviços da universidade?**
 
-**Pergunta 4.** As necessidades variam entre estudantes ingressantes, veteranos, estudantes que trabalham, pessoas com deficiência ou outros perfis? O que você observa?
+**4. Os estudantes têm necessidades diferentes dependendo do período, da rotina ou de alguma necessidade de acessibilidade?**
 
-### Bloco C — problemas atuais
+*Complemento:* Você percebe alguma dificuldade específica entre calouros, veteranos, estudantes que trabalham ou pessoas com deficiência?
 
-**Pergunta 5.** Quais dificuldades são observadas quando os estudantes tentam localizar informações acadêmicas?
+## BLOCO C — Quais são as dificuldades atuais?
 
-**Pergunta 6.** Como os estudantes acompanham atualmente datas, prazos, provas, atividades e eventos?
+**5. Quais são as maiores dificuldades dos estudantes para encontrar informações da universidade?**
 
-**Pergunta 7.** Há situações de informação desatualizada, comunicação duplicada ou dificuldade para saber qual canal consultar? Poderia dar um exemplo?
+**6. Como os estudantes ficam sabendo das datas de provas, trabalhos, matrículas e eventos?**
 
-**Pergunta 8.** Quais dificuldades aparecem no acesso a orientações sobre serviços acadêmicos e administrativos?
+**7. Já aconteceu de uma informação estar desatualizada, aparecer em vários lugares ou ser difícil de encontrar?**
 
-### Bloco D — prioridades
+*Complemento:* Você poderia contar um exemplo?
 
-**Pergunta 9.** Entre as dificuldades mencionadas, quais deveriam receber prioridade? Por quê?
+**8. Os estudantes encontram dificuldades para conseguir informações sobre documentos, matrículas, declarações e outros serviços acadêmicos?**
 
-**Pergunta 10.** Que melhoria teria maior benefício para a rotina dos estudantes?
+## BLOCO D — O que precisa melhorar?
 
-### Bloco E — fontes de informação
+**9. Na sua opinião, quais dessas dificuldades precisam ser resolvidas primeiro? Por quê?**
 
-**Pergunta 11.** Quais canais, documentos, calendários, regulamentos ou sistemas são utilizados atualmente?
+**10. O que poderia melhorar para facilitar o dia a dia dos estudantes?**
 
-**Pergunta 12.** Quais fontes oficiais nossa equipe deveria consultar para compreender corretamente os processos?
+## BLOCO E — Onde encontramos as informações?
 
-### Bloco F — padrões existentes
+**11. Quais sites, sistemas, documentos ou canais são utilizados atualmente para divulgar informações aos estudantes?**
 
-**Pergunta 13.** Existe alguma plataforma ou sistema já utilizado para disponibilizar informações aos estudantes? Como funciona em linhas gerais?
+**12. Quais desses canais ou documentos nossa equipe deveria consultar para conhecer melhor o funcionamento da universidade?**
 
-**Pergunta 14.** Quais aspectos dos canais atuais funcionam bem e quais poderiam ser melhorados?
+## BLOCO F — Ferramentas que já existem
 
-### Bloco G — contato técnico
+**13. A universidade já possui algum sistema ou aplicativo para os estudantes consultarem informações acadêmicas? Como ele funciona?**
 
-**Pergunta 15.** Qual setor ou profissional poderia esclarecer dúvidas adicionais sobre os processos ou sistemas mencionados?
+**14. O que funciona bem nos meios de comunicação atuais e o que poderia melhorar?**
 
-### Bloco H — restrições
+## BLOCO G — Quem pode ajudar?
 
-**Pergunta 16.** Quais limitações técnicas, institucionais ou operacionais precisam ser consideradas em uma proposta de aplicativo?
+**15. Existe algum setor ou funcionário que poderia nos ajudar a conhecer melhor os serviços e sistemas da universidade?**
 
-**Pergunta 17.** Quais cuidados devem ser considerados quanto a privacidade, segurança e acessibilidade?
+## BLOCO H — Limitações e cuidados
 
-### Encerramento
+**16. Existe alguma dificuldade ou limitação que precisamos considerar ao propor um aplicativo para os estudantes?**
 
-**Pergunta 18.** Existe alguma necessidade importante da comunidade acadêmica que ainda não abordamos e que você recomenda investigar?
+*Complemento:* Por exemplo, falta de internet, limitações de sistemas ou regras da instituição?
 
-## 6. Falas de apoio do entrevistador
+**17. Quais cuidados devemos ter para proteger as informações dos estudantes e facilitar o uso do aplicativo por pessoas com deficiência?**
 
-- Para pedir exemplo: “Você poderia contar uma situação em que isso aconteceu, sem identificar ninguém?”
-- Para aprofundar: “O que acontece depois? Como a pessoa resolve essa dificuldade hoje?”
-- Para esclarecer: “Quando você diz [termo], poderia explicar o que significa nesse contexto?”
-- Para não induzir: “Há outras possibilidades ou experiências diferentes?”
-- Para encerrar um tema: “Obrigado. Vou registrar esse ponto e passar para a próxima questão.”
+## ENCERRAMENTO
 
-## 7. Fala de encerramento
+**18. Existe alguma outra dificuldade ou sugestão sobre a vida acadêmica dos estudantes que ainda não perguntamos e que você gostaria de compartilhar?**
 
-> Estamos chegando ao final. Existe algo mais que considera importante compartilhar? Agradecemos muito pelo tempo e pelas informações. Sua contribuição nos ajudará a compreender o contexto antes de desenvolvermos a proposta. Se precisarmos confirmar algum detalhe, podemos entrar em contato pelo canal que você indicar. Muito obrigado!
-
-## 8. Registro das respostas
-
-| Pergunta/bloco | Síntese fiel da resposta (sem identificar pessoas) | Observação/fonte a confirmar |
-|---|---|---|
-| A — Demanda | [PREENCHER APÓS A REUNIÃO] | |
-| B — Público | [PREENCHER APÓS A REUNIÃO] | |
-| C — Problemas | [PREENCHER APÓS A REUNIÃO] | |
-| D — Prioridades | [PREENCHER APÓS A REUNIÃO] | |
-| E — Fontes | [PREENCHER APÓS A REUNIÃO] | |
-| F — Padrões | [PREENCHER APÓS A REUNIÃO] | |
-| G — Contato técnico | [PREENCHER APÓS A REUNIÃO] | |
-| H — Restrições | [PREENCHER APÓS A REUNIÃO] | |
-
-## 9. Síntese do briefing
+## 9. Síntese das Informações
 
 ### Demanda inicial
 [PREENCHER COM BASE NA FALA DO PARTICIPANTE.]
 
-### Pessoas afetadas
-[PREENCHER.]
 
 ### Problemas apontados
 [PREENCHER.]
@@ -148,11 +115,20 @@ Uma pessoa que represente ou conheça os processos da comunidade acadêmica, por
 ### Questões que permanecem abertas
 [PREENCHER.]
 
-## 10. Evidências
-
-- Roteiro efetivamente utilizado.
-- Síntese da reunião.
+## . Evidências
 - Registro da realização da reunião, preservando a identidade.
 - Consentimentos, quando aplicável, guardados com acesso restrito.
 
-Guardar os arquivos em `EVIDENCIAS/briefing/`. Não incluir dados pessoais ou gravações públicas no repositório sem autorização e necessidade acadêmica.
+## 5. Registro da entrevista
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="img/Registro da entrevista.jpeg" alt="Figura 1" width="90%"><br>
+      <strong>Figura 1 </strong>
+    </td>
+    <td align="center" width="50%">
+      <img src="img/registro da entrevista 2.jpeg" alt="Figura 2" width="90%"><br>
+      <strong>Figura 2 </strong>
+    </td>
+  </tr>
+</table>
