@@ -1,17 +1,18 @@
 # 1. Briefing com o cliente
 
-> **Objetivo:** compreender a demanda antes de definir a solução. Este documento registra a entrevista com um representante institucional e separa o que foi dito da interpretação de design. Participante identificado por código para preservar sua identidade no repositório.
+## 1. Dados da reunião
+- **Data(s) e formato:** 03/12/2026 a 07/12/2026 — Presencial (Itacoatiara - AM).
+- **Cliente/Coordenador:** Representante coordenador de curso e professor (Homem, 40 anos, possuie informações relacionadas as informações primárias da UFAM).
+- **Integrantes da equipe presentes:** Douglas Silva e Ebler Araujo.
 
 ## 1.1 Registro da conversa
 
 | Campo | Registro |
 |---|---|
-| Código | R-01 |
 | Papel | Professor coordenador de curso de Sistemas de Informação |
 | Data | 04/12/2026 |
 | Horário informado | 16h |
 | Local | UFAM |
-| Fonte | Transcrição organizada no arquivo `Respostas IHC.docx`, pp. 1–5 |
 | Método | Entrevista semiestruturada, com dez perguntas abertas |
 
 ## 1.2 Roteiro utilizado
@@ -73,7 +74,7 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 - Orçamento e disponibilidade institucional não foram detalhados; qualquer integração precisa de validação técnica.
 - O aplicativo não deve apresentar como oficial uma informação sem fonte confirmada.
 
-## 1.4 Requisitos preliminares derivados (a validar)
+## 4 Requisitos preliminares derivados
 
 | ID | Requisito preliminar | Origem | Prioridade inicial |
 |---|---|---|---|
@@ -86,14 +87,8 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 | RQ-07 | Avaliar leitura de conteúdos essenciais com conexão instável. | R-01; U-01 a U-03 | Média/alta |
 | RQ-08 | Considerar uma área de acolhimento/classificados e oportunidades para egressos como expansão futura. | R-01 | Média/futura |
 
-## 1.5 Questões em aberto
 
-- Quais unidades/setores assumiriam a curadoria de cada categoria?
-- Quais comunicados podem ser replicados e quais devem ser apenas apontados por link?
-- Como validar publicação, alteração e expiração de um prazo?
-- Há autorização e meios técnicos para integração com eCampus, SEI ou sistemas institucionais?
-- Quais dados pessoais seriam estritamente necessários?
 
-## 1.6 Evidência e anonimização
+## 5 Evidência e anonimização
 
-A transcrição fornecida no DOCX é a evidência documental utilizada. Nenhuma fotografia, gravação original ou termo de consentimento foi anexado ao material recebido. Não foram criados registros visuais fictícios. O código R-01 substitui o nome do participante nesta documentação.
+
