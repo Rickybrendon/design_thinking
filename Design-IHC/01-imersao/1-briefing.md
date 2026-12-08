@@ -101,7 +101,5 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 | ![Registro visual 03: conversa em área aberta](imagens/registro-entrevista-03.jpg) | ![Registro visual 04: conversa em grupo](imagens/registro-entrevista-04.jpg) |
 | Registro de conversa em área aberta do campus. | Registro de conversa em grupo. |
 
-**Cuidados com identidade e uso de imagem:** os recortes preservam as tarjas que já estavam presentes no PDF fornecido; nenhuma área coberta foi restaurada. Algumas pessoas permanecem com o rosto visível. Antes de tornar o repositório público, a equipe deve confirmar que possui autorização para divulgar as imagens ou, se necessário, anonimizar também os rostos ainda visíveis. O código R-01 continua sendo utilizado no texto para identificar o representante sem publicar seu nome.
 
-**Fonte das fotografias:** `Registro das entrevistas.pdf`, fornecido pela equipe (2 páginas). **Fonte da síntese:** `Respostas IHC.docx`, fornecido pela equipe.
 
