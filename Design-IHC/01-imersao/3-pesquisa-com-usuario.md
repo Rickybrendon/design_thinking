@@ -135,3 +135,12 @@ A contagem é um instrumento de síntese do conjunto pequeno de entrevistas. “
 | Internet e acessibilidade devem estar no início do projeto. | Conexão instável e uma necessidade visual registrada. | Interface leve, contraste, texto claro e avaliação offline/acessível. |
 | Contato institucional precisa ser confiável. | Números desatualizados/sem resposta e coordenação como intermediária. | Mostrar responsável, horário e alternativas de contato, após validação. |
 
+## 4. Evidências da Pesquisa
+As entrevistas foram realizadas presencialmente com autorização dos participantes e registradas em video para garantir a fidelidade das informações coletadas durante a pesquisa.
+
+Os registros em áudio das entrevistas encontram-se disponíveis no link abaixo:
+
+📁 Pasta com os registros das entrevistas:
+  [**Vídeos das entrevistas**](https://drive.google.com/drive/folders/1dOylKNU1ISFc5Kh-grqSJ7H-A7ltZTAE)
+
+Além disso, foram coletados os Termos de Consentimento Livre e Esclarecido (TCLE), que que serão entregue pelo classroom.
