@@ -91,8 +91,6 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 
 ## 5 Evidência e anonimização
 
-| Registro visual 01 — PDF, página 1 (parte superior) | Registro visual 02 — PDF, página 1 (parte inferior) |
-|:---:|:---:|
-| ![Registro visual 01: conversa em ambiente institucional](imagens/registr<img width="940" height="788" alt="1" src="https://github.com/user-attachments/assets/a10b00de-bb74-4b6b-a163-c39ac48bdb97" />
-o-entrevista-01.jpg) 
+<img width="940" height="788" alt="1" src="https://github.com/user-attachments/assets/233da813-780a-41b1-bac0-0c00af643d34" />
+
 
