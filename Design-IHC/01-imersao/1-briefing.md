@@ -74,7 +74,7 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 - Orçamento e disponibilidade institucional não foram detalhados; qualquer integração precisa de validação técnica.
 - O aplicativo não deve apresentar como oficial uma informação sem fonte confirmada.
 
-## 4 Requisitos preliminares derivados
+## 4  Questões que ainda precisam ser investigadas e aprimoradas
 
 | ID | Requisito preliminar | Prioridade inicial |
 |---|---|---|
