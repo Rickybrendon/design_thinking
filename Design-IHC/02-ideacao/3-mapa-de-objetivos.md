@@ -1,4 +1,4 @@
-# 3. Mapa de Objetivos dos usuários
+# 3. Mapa de Objetivos: Conecta UFAM
 
 O mapa expressa **o que** cada papel deseja alcançar, sem descrever operações ou sequências de passos. Os passos e planos ficam nos HTAs, conforme a distinção exigida pelo enunciado.
 
