@@ -1,0 +1,40 @@
+digraph MoLIC {
+ graph [rankdir=TB, bgcolor="white", pad="0.25", nodesep="0.28", ranksep="0.38", fontname="Arial", label="MoLIC — VISÃO GERAL DAS CONVERSAS", labelloc=t, fontsize=17];
+ node [shape=box, style="rounded,filled", fillcolor="#F8FAFC", color="#334155", fontname="Arial", fontsize=10, margin="0.14,0.10", width=3.0];
+ edge [color="#475569", fontname="Arial", fontsize=8, arrowsize=0.7];
+ start [shape=oval, label="Entrada", fillcolor="#DBEAFE", width=1.5];
+ home [label="CENA 1 — Início\nBusca e atalhos por objetivo", fillcolor="#DCEAFE", penwidth=2, width=3.8];
+ notice [label="CENA 2 — Avisos\nPesquisar • filtrar • selecionar"];
+ calendar [label="CENA 3 — Calendário\nConsultar data • salvar lembrete"];
+ service [label="CENA 4 — Serviços\nLer requisitos • ver passos"];
+ opportunity [label="CENA 5 — Oportunidades\nFiltrar • conferir prazo e edital"];
+ help [label="CENA 6 — Ajuda e contatos\nLocalizar setor • abrir canal"];
+ access [label="CENA 7 — Acessibilidade\nAjustar texto e contraste"];
+ detail [label="CENA 8 — Detalhe\nResumo • vigência • atualização • fonte"];
+ official [shape=component, label="Fonte / sistema oficial\n(eCampus, página, edital, setor)", fillcolor="#F1F5F9", width=3.2];
+ fail [shape=octagon, label="RUPTURA\nSem conexão / link indisponível\nInformar limite e alternativa", fillcolor="#FEF2F2", color="#B91C1C", width=3.4];
+ end [shape=doublecircle, label="Objetivo alcançado", fillcolor="#DCFCE7", width=2.0];
+ start -> home [label="abrir"];
+ home -> notice [label="ver avisos"];
+ home -> calendar [label="acompanhar prazos"];
+ home -> service [label="consultar serviço"];
+ home -> opportunity [label="buscar oportunidade"];
+ home -> help [label="pedir orientação"];
+ home -> access [label="ajustar leitura"];
+ {rank=same; notice; calendar; service;}
+ {rank=same; opportunity; help; access;}
+ notice -> detail [label="abrir item"];
+ calendar -> detail [label="ver evento"];
+ detail -> official [label="confirmar origem"];
+ service -> official [label="continuar no sistema"];
+ opportunity -> official [label="abrir edital"];
+ help -> official [label="abrir contato"];
+ official -> end [label="consultou / encaminhou"];
+ access -> home [label="preferência aplicada"];
+ notice -> fail [label="falha"];
+ detail -> fail [label="link quebrado"];
+ calendar -> fail [label="sem rede"];
+ service -> fail [label="fonte fora do ar"];
+ opportunity -> fail [label="edital indisponível"];
+ fail -> home [label="retornar / tentar de novo"];
+}
