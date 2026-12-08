@@ -21,18 +21,6 @@ Esta pergunta é uma formulação inicial a ser refinada com evidências. Não a
 
 Investigar a demanda, o contexto e as necessidades dos usuários; transformar os achados em personas e modelos de interação; e elaborar esboços de baixa fidelidade para uma solução coerente com os objetivos identificados.
 
-## 4. Equipe
-
-Preencher com os seis integrantes efetivos da equipe:
-
-| Nº | Nome completo | Responsabilidade principal | Contato institucional (opcional) |
-|---|---|---|---|
-| 1 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| 2 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| 3 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| 4 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| 5 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| 6 | [PREENCHER] | [PREENCHER] | [PREENCHER] |
 
 ## 5. Navegação da documentação
 
