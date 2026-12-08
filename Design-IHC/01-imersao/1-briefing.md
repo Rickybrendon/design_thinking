@@ -3,6 +3,7 @@
 ## 1. Dados da reunião
 - **Data(s) e formato:** 03/12/2026 a 07/12/2026 — Presencial (Itacoatiara - AM).
 - **Coordenador:** Representante coordenador de curso e professor (Homem, 40 anos, possuie informações relacionadas as informações primárias da UFAM).
+- **Nome:** Rainer Xavier de Amorim
 - **Integrantes da equipe presentes:** Douglas Silva e Ebler Araujo.
 
 ## 1.1 Registro da conversa
