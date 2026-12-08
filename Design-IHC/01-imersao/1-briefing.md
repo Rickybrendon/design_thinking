@@ -9,7 +9,7 @@
 
 | Campo | Registro |
 |---|---|
-| Papel | Professor coordenador de curso de Sistemas de Informação |
+| Cargo | Professor coordenador de curso de Sistemas de Informação |
 | Data | 04/12/2026 |
 | Horário informado | 16h |
 | Local | UFAM |
@@ -77,7 +77,7 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 ## 4 Requisitos preliminares derivados
 
 | ID | Requisito preliminar | Prioridade inicial |
-|---|---|---|---|
+|---|---|---|
 | RQ-01 | Exibir comunicados por categoria, data e curso/área quando disponível. | Alta |
 | RQ-02 | Mostrar setor/fonte, data de publicação e validade em cada comunicado. | Alta |
 | RQ-03 | Oferecer calendário e lembretes configuráveis. | Alta |
