@@ -2,8 +2,7 @@
 
 ## 1. Dados da reunião
 - **Data(s) e formato:** 03/12/2026 a 07/12/2026 — Presencial (Itacoatiara - AM).
-- **Cliente/Coordenador:** Representante coordenador de curso e professor (Homem, 40 anos, possuie informações relacionadas as informações primárias da UFAM).
-- **Nome:** Rainer Xavier de Amorim
+- **Coordenador:** Representante coordenador de curso e professor (Homem, 40 anos, possuie informações relacionadas as informações primárias da UFAM).
 - **Integrantes da equipe presentes:** Douglas Silva e Ebler Araujo.
 
 ## 1.1 Registro da conversa
@@ -87,6 +86,14 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 | RQ-06 | Usar layout legível, contraste e rótulos que não dependam apenas de cores. | Alta |
 | RQ-07 | Avaliar leitura de conteúdos essenciais com conexão instável. | Média/alta |
 | RQ-08 | Considerar uma área de acolhimento/classificados e oportunidades para egressos como expansão futura. | Média/futura |
+
+## 1.5 Questões em aberto
+
+- Quais unidades/setores assumiriam a curadoria de cada categoria?
+- Quais comunicados podem ser replicados e quais devem ser apenas apontados por link?
+- Como validar publicação, alteração e expiração de um prazo?
+- Há autorização e meios técnicos para integração com eCampus, SEI ou sistemas institucionais?
+- Quais dados pessoais seriam estritamente necessários?
 
 
 
