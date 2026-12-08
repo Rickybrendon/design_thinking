@@ -1,7 +1,6 @@
 # 3. Mapa de Objetivos: Conecta UFAM
 
-O mapa expressa **o que** cada papel deseja alcançar, sem descrever operações ou sequências de passos. Os passos e planos ficam nos HTAs, conforme a distinção exigida pelo enunciado.
-
+Cada quadro reúne um **objetivo final** e os objetivos que o instrumentam diretamente. Neste momento o mapa mostra apenas objetivos; as operações e os planos de cada tarefa
 ![Mapa visual de objetivos](imagens/mapa-de-objetivos.svg)
 
 ## Papéis
