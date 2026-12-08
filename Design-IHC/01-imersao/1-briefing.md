@@ -91,4 +91,17 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 
 ## 5 Evidência e anonimização
 
+| Registro visual 01 — PDF, página 1 (parte superior) | Registro visual 02 — PDF, página 1 (parte inferior) |
+|:---:|:---:|
+| ![Registro visual 01: conversa em ambiente institucional](imagens/registro-entrevista-01.jpg) | ![Registro visual 02: conversa entre participantes](imagens/registro-entrevista-02.jpg) |
+| Registro de conversa em ambiente institucional. | Registro de conversa em ambiente interno. |
+
+| Registro visual 03 — PDF, página 2 (parte superior) | Registro visual 04 — PDF, página 2 (parte inferior) |
+|:---:|:---:|
+| ![Registro visual 03: conversa em área aberta](imagens/registro-entrevista-03.jpg) | ![Registro visual 04: conversa em grupo](imagens/registro-entrevista-04.jpg) |
+| Registro de conversa em área aberta do campus. | Registro de conversa em grupo. |
+
+**Cuidados com identidade e uso de imagem:** os recortes preservam as tarjas que já estavam presentes no PDF fornecido; nenhuma área coberta foi restaurada. Algumas pessoas permanecem com o rosto visível. Antes de tornar o repositório público, a equipe deve confirmar que possui autorização para divulgar as imagens ou, se necessário, anonimizar também os rostos ainda visíveis. O código R-01 continua sendo utilizado no texto para identificar o representante sem publicar seu nome.
+
+**Fonte das fotografias:** `Registro das entrevistas.pdf`, fornecido pela equipe (2 páginas). **Fonte da síntese:** `Respostas IHC.docx`, fornecido pela equipe.
 
