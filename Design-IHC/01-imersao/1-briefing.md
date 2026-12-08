@@ -94,6 +94,12 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 | Registro visual 01 — PDF, página 1 (parte superior) | Registro visual 02 — PDF, página 1 (parte inferior) |
 |:---:|:---:|
 | ![Registro visual 01: conversa em ambiente institucional](imagens/registro-entrevista-01.jpg) | 
+![Registro visual 02: conversa entre participantes](imagens/registro-entrevista-02.jpg) |
+| Registro de conversa em ambiente institucional. | Registro de conversa em ambiente interno. |
 
+| Registro visual 03 — PDF, página 2 (parte superior) | Registro visual 04 — PDF, página 2 (parte inferior) |
+|:---:|:---:|
+| ![Registro visual 03: conversa em área aberta](imagens/registro-entrevista-03.jpg) | ![Registro visual 04: conversa em grupo](imagens/registro-entrevista-04.jpg) |
+| Registro de conversa em área aberta do campus. | Registro de conversa em grupo. |
 
 
