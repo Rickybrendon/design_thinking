@@ -46,6 +46,3 @@ A matriz foi construída depois da leitura do briefing e das quatro entrevistas 
 | Acessibilidade | Quais ajustes são realmente necessários? | Sessão de avaliação participativa com a pessoa, sem presumir preferências. |
 | Conectividade | Quais recursos são usados sem sinal? | Teste de protótipo em cenário de conexão limitada. |
 
-## Rastreamento
-
-As afirmações numéricas usam apenas os quatro relatos de usuários do arquivo `Respostas IHC.docx`; a entrevista do representante é analisada separadamente e não entra no denominador. Amostra pequena e não probabilística: resultados indicam temas recorrentes, não percentuais generalizáveis para a UFAM.
