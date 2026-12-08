@@ -76,16 +76,16 @@ A coordenação administrativa foi mencionada como setor que detém informaçõe
 
 ## 4 Requisitos preliminares derivados
 
-| ID | Requisito preliminar | Origem | Prioridade inicial |
+| ID | Requisito preliminar | Prioridade inicial |
 |---|---|---|---|
-| RQ-01 | Exibir comunicados por categoria, data e curso/área quando disponível. | R-01; estudantes | Alta |
-| RQ-02 | Mostrar setor/fonte, data de publicação e validade em cada comunicado. | R-01; egressa | Alta |
-| RQ-03 | Oferecer calendário e lembretes configuráveis. | R-01; estudantes | Alta |
-| RQ-04 | Organizar oportunidades de pesquisa, extensão, bolsas e monitoria. | R-01; estudantes/egressa | Alta |
-| RQ-05 | Disponibilizar guias de serviços acadêmicos e canal responsável. | R-01; estudantes | Alta |
-| RQ-06 | Usar layout legível, contraste e rótulos que não dependam apenas de cores. | Entrevista U-03 | Alta |
-| RQ-07 | Avaliar leitura de conteúdos essenciais com conexão instável. | R-01; U-01 a U-03 | Média/alta |
-| RQ-08 | Considerar uma área de acolhimento/classificados e oportunidades para egressos como expansão futura. | R-01 | Média/futura |
+| RQ-01 | Exibir comunicados por categoria, data e curso/área quando disponível. | Alta |
+| RQ-02 | Mostrar setor/fonte, data de publicação e validade em cada comunicado. | Alta |
+| RQ-03 | Oferecer calendário e lembretes configuráveis. | Alta |
+| RQ-04 | Organizar oportunidades de pesquisa, extensão, bolsas e monitoria. | Alta |
+| RQ-05 | Disponibilizar guias de serviços acadêmicos e canal responsável. | Alta |
+| RQ-06 | Usar layout legível, contraste e rótulos que não dependam apenas de cores. | Alta |
+| RQ-07 | Avaliar leitura de conteúdos essenciais com conexão instável. | Média/alta |
+| RQ-08 | Considerar uma área de acolhimento/classificados e oportunidades para egressos como expansão futura. | Média/futura |
 
 
 
