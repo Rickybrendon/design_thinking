@@ -1,92 +1,111 @@
-# Pesquisa complementar com usuários — Campus em Dia
+# 3. Pesquisa complementar com usuários
 
-## 1. Objetivo
+## 3.1 Objetivo
 
-Investigar, junto a estudantes que representem o público da proposta, as formas atuais de acesso às informações acadêmicas e aos serviços universitários. A pesquisa deverá verificar as suposições e esclarecer dúvidas identificadas na Matriz CSD.
+Investigar, do ponto de vista de estudantes e egressos, as dúvidas levantadas na Matriz CSD: canais usados, dificuldades para encontrar informações, entendimento de serviços, acompanhamento de prazos, busca de oportunidades, acesso e necessidades de acessibilidade. As perguntas foram organizadas a partir das dimensões PATHY (Quem, Contexto, Problemas, Experiências com Tecnologia e Soluções Existentes), sem preencher essas dimensões com respostas imaginadas.
 
-## . Público e critérios
+## 3.2 Método e participantes
 
-- Público-alvo: estudantes do ICET/UFAM.
-- Participação: voluntária.
-- Critério de inclusão: pessoa que estude no ICET e aceite participar após receber explicação sobre a finalidade acadêmica.
-- Não solicitar matrícula, CPF, telefone pessoal ou outras informações desnecessárias.
-- Identificar participantes por códigos (U01, U02, U03...).
+Foram analisadas quatro entrevistas semiestruturadas com usuários: três estudantes em curso e uma pessoa egressa. Também foi analisada, separadamente, uma entrevista com representante institucional, registrada no briefing. Os nomes próprios do DOCX não são reproduzidos nesta documentação.
 
-## . Método proposto
+| Código | Perfil informado | Data | Material analisado |
+|---|---|---|---|
+| U-01 | Estudante de Engenharia de Produção, 20 anos, graduação em andamento | 03/12/2026 | Respostas às perguntas para alunos |
+| U-02 | Estudante de Farmácia, 26 anos, graduação em andamento | 03/12/2026 | Respostas às perguntas para alunos |
+| U-03 | Estudante de Farmácia, 19 anos; entrevista registrou necessidade visual como “Baixa Visão (daltônico)” | 03/12/2026 | Respostas às perguntas para alunos |
+| U-04 | Egressa de Matemática e Física, 25 anos, conclusão em 2026 | 07/12/2026 | Roteiro de entrevista com egressos |
+| R-01 | Professor coordenador de curso de Sistemas de Informação | 04/12/2026 | Entrevista de representante, tratada no briefing |
 
-Aplicar um formulário curto e/ou realizar entrevistas semiestruturadas com estudantes. Registrar o método escolhido, período de coleta, número efetivo de participantes e eventuais limitações.
+**Limitação:** o material fornecido contém respostas/transcrições organizadas, mas não inclui áudio, fotos, formulário original, termo de consentimento ou lista de perguntas de aprofundamento adicionais. Não foram inventadas evidências de campo.
 
-### Roteiro de apresentação ao estudante
+## 3.3 Roteiro para estudantes em curso (10 perguntas)
 
-> Olá! Somos estudantes do ICET/UFAM e estamos realizando uma pesquisa para um trabalho acadêmico da disciplina Interação Humano-Computador. Queremos entender como os estudantes encontram informações acadêmicas e orientações sobre serviços da universidade. A participação é voluntária e as respostas serão analisadas de forma agrupada, sem identificação pessoal. Não há respostas certas ou erradas; queremos conhecer sua experiência real. Você aceita participar?
+1. Como você costuma ficar sabendo dos avisos e das notícias importantes da universidade?
+2. Quando precisa encontrar uma informação acadêmica, onde costuma procurar?
+3. Você já teve dificuldade para encontrar alguma informação importante da universidade? O que aconteceu?
+4. Como você acompanha as datas de provas, trabalhos, matrículas e outros prazos?
+5. Quais dificuldades você encontra para acompanhar os avisos e as atividades da universidade?
+6. Quando não consegue encontrar uma informação, o que costuma fazer?
+7. Como você faz para conseguir informações sobre documentos, matrículas e outros serviços acadêmicos?
+8. Quais aplicativos, sites ou ferramentas você utiliza para organizar sua rotina de estudos?
+9. Você já encontrou dificuldades para acessar, ler ou entender alguma informação nos canais digitais da universidade? Pode contar como foi?
+10. Conte uma situação que você gostaria que fosse mais simples na sua rotina acadêmica.
 
-## . Perguntas para formulário/entrevista
+## 3.4 Roteiro para pessoa egressa (11 perguntas)
 
-### Perfil mínimo não identificável
+1. Durante sua graduação, como você ficava sabendo dos avisos e comunicados importantes da universidade?
+2. Você tinha facilidade para encontrar informações sobre matrículas, disciplinas, documentos e outros serviços acadêmicos?
+3. Qual foi a maior dificuldade que enfrentou para encontrar informações durante sua graduação?
+4. Como você acompanhava as datas de provas, trabalhos, matrículas e outros prazos?
+5. Você já perdeu algum prazo ou deixou de participar de alguma atividade por falta de informação?
+6. Quando precisava resolver algum problema acadêmico, sabia onde procurar ajuda?
+7. Quais canais ou ferramentas você mais utilizava para acompanhar sua vida acadêmica?
+8. Na sua experiência, o que poderia ter sido melhor na comunicação entre a universidade e os estudantes?
+9. Se pudesse mudar alguma coisa na forma como as informações acadêmicas eram disponibilizadas, o que mudaria?
+10. Que conselho você daria para melhorar o acesso às informações e facilitar a vida dos estudantes atuais?
+11. Como egresso, você está tendo informações de pós-graduações ou outras informações pós-formatura?
 
-1. Em qual etapa do curso você está? ( ) Início ( ) Meio ( ) Final ( ) Prefiro não informar.
-2. Com que frequência você precisa procurar informações acadêmicas? ( ) Diariamente ( ) Semanalmente ( ) Mensalmente ( ) Raramente.
-3. Onde você costuma procurar avisos e comunicados acadêmicos? (marque todos os aplicáveis) ( ) E-mail ( ) Sistema acadêmico ( ) Site institucional ( ) Redes sociais ( ) Grupos de mensagens ( ) Murais ( ) Pergunto a colegas/servidores ( ) Outro: ____.
-4. Quando precisa de uma informação acadêmica, normalmente consegue encontrá-la? ( ) Sempre ( ) Na maioria das vezes ( ) Às vezes ( ) Raramente ( ) Nunca.
-5. Conte uma situação recente em que foi fácil ou difícil encontrar uma informação importante. Não mencione nomes de pessoas.
-6. Como acompanha provas, atividades, eventos e prazos? ( ) Agenda de papel ( ) Calendário digital ( ) Mensagens ( ) Sistema/site ( ) Memória ( ) Outro: ____.
-7. Já deixou de perceber uma data ou comunicado por não ter encontrado a informação a tempo? ( ) Sim ( ) Não ( ) Prefiro não responder. Se desejar, explique: ____.
-8. Quais orientações ou serviços acadêmicos você procura com mais frequência? Resposta aberta: ____.
-9. Você sabe onde encontrar os requisitos e o caminho para solicitar esses serviços? ( ) Sim, facilmente ( ) Sim, mas com esforço ( ) Não ( ) Não se aplica.
+## 3.5 Síntese por entrevista
 
-### Uso de tecnologia e acessibilidade
+### U-01 — estudante de Engenharia de Produção
 
-10. Qual dispositivo utiliza com mais frequência para procurar informações acadêmicas? ( ) Celular ( ) Computador/notebook ( ) Tablet ( ) Outro.
-11. O que mais dificulta a navegação nos canais digitais? ( ) Texto pequeno ( ) Linguagem difícil ( ) Muitas etapas ( ) Informações desatualizadas ( ) Links difíceis de encontrar ( ) Internet/dispositivo ( ) Não encontro dificuldades ( ) Outro.
-12. Há algum recurso de acessibilidade ou forma de apresentação que ajudaria você a consultar informações? (resposta opcional e aberta).
-13. Você prefere informações apresentadas principalmente como: ( ) Texto curto e direto ( ) Passo a passo ( ) Imagens/ícones com texto ( ) Áudio/vídeo ( ) Combinação. Pode explicar? ____.
+- **Canais:** Instagram e WhatsApp; procura informações também no campus, conforme o assunto.
+- **Dificuldades:** acesso a projetos; site da UFAM percebido como carregado de informações; internet e comunicação com professores.
+- **Prazos:** notificações de professores no WhatsApp.
+- **Estratégias:** pergunta a colegas; usa Google Agenda, notas e grupos.
+- **Necessidade expressa:** tornar mais simples o acesso a projetos, horários e datas de provas/trabalhos.
 
-### Priorização e sugestão
+### U-02 — estudante de Farmácia
 
-14. Quais três tipos de informação deveriam ser mais fáceis de localizar? (resposta aberta ou lista definida após briefing).
-15. O que mudaria para tornar a consulta de informações acadêmicas mais simples? (resposta aberta).
+- **Canais:** WhatsApp, Instagram e coordenação.
+- **Dificuldades:** em geral consegue localizar informações, mas relata internet pouco confiável no campus; precisou buscar presencialmente orientação sobre ACC.
+- **Ponto importante:** relata que estudantes podem ter vergonha de perguntar pessoalmente; também aponta desconhecimento sobre créditos/ACC e dificuldade de descobrir oportunidades de iniciação científica e vagas em projetos.
+- **Ferramentas:** Canva, Google Acadêmico e ferramentas de organização colaborativa; também mencionou aplicativo de consulta de notas.
 
-## 6. Plano de coleta
+### U-03 — estudante de Farmácia com necessidade de acessibilidade visual registrada
 
-| Item | Registro da equipe |
-|---|---|
-| Método efetivamente utilizado | [PREENCHER] |
-| Ferramenta/local | [PREENCHER] |
-| Período de coleta | [PREENCHER] |
-| Número de convites enviados | [PREENCHER] |
-| Número de participantes efetivos | [PREENCHER] |
-| Critérios de inclusão | Estudantes do ICET que aceitaram participar |
-| Responsável pela coleta | [PREENCHER] |
-| Limitações | [PREENCHER] |
+- **Canais:** WhatsApp, portal de comunicação e, conforme o tipo de informação, Instagram/campus.
+- **Dificuldades:** acesso a projetos; internet e comunicação; site percebido como visualmente poluído e grupos com conversas desnecessárias.
+- **Prazos:** notificações dos professores no WhatsApp.
+- **Estratégias:** pergunta aos colegas e usa aplicativos de notas.
+- **Implicação:** a interface deve assegurar contraste e legibilidade, apresentar rótulos textuais e não comunicar estado somente por cor. A necessidade específica deve ser confirmada em uma avaliação participativa.
 
-## 8. Síntese dos resultados — preencher após coleta
+### U-04 — pessoa egressa de Matemática e Física
 
-### Caracterização geral (sem identificar pessoas)
-[DESCREVER QUANTIDADE, PERFIS AMPLOS E LIMITAÇÕES DA AMOSTRA.]
+- **Canais:** durante a graduação, WhatsApp, professores em aula e eCampus.
+- **Dificuldades:** matrícula após o primeiro período, disciplinas optativas, possibilidade de cursar disciplinas em outros cursos e acesso a projetos de extensão.
+- **Consequência relatada:** deixou de participar de PIBIC/PIBEX e outras atividades por falta de informação.
+- **Comunicação:** mensagens desnecessárias no grupo faziam informações se perder; números de contato indicados nem sempre respondiam ou estavam atualizados.
+- **Pós-formatura:** não recebia informações de pós-graduação de modo organizado; descobria por professores e colegas.
 
-### Canais mais utilizados
-[APRESENTAR CONTAGENS E DENOMINADORES REAIS.]
+### R-01 — representante institucional (síntese relacionada)
 
-### Dificuldades recorrentes
-[AGRUPAR RELATOS SEM ALTERAR O SENTIDO.]
+O representante reforçou o risco de comunicados perdidos em grupos, problemas de acesso a links, dificuldade maior dos ingressantes e necessidade de aproximar estudantes dos setores responsáveis. Sugeriu considerar oportunidades, acolhimento, contatos de centros acadêmicos, classificados internos e divulgação de oportunidades para egressos. Essas sugestões são possibilidades mencionadas, não requisitos já validados.
 
-### Necessidades identificadas
-[DESCREVER NECESSIDADES COM EVIDÊNCIAS.]
+## 3.6 Gráfico e leitura dos temas
 
-### Necessidades de acessibilidade
-[REGISTRAR SOMENTE O QUE FOI INFORMADO VOLUNTARIAMENTE; NÃO INFERIR DEFICIÊNCIA.]
+![Frequência de temas nos usuários](imagens/grafico-achados.svg)
 
-### Oportunidades de design
-[RELACIONAR CADA OPORTUNIDADE A UM ACHADO.]
+A contagem é um instrumento de síntese do conjunto pequeno de entrevistas. “Dificuldade com projetos/oportunidades” reúne relatos sobre acesso, divulgação ou falta de conhecimento; “sobrecarga/fragmentação” reúne menções explícitas à poluição do site/grupos ou excesso de mensagens. Uma pessoa pode contribuir para mais de um tema.
 
+## 3.7 Insights consolidados
 
-## 10. Evidências
+| Insight | Evidência | Decisão de design resultante |
+|---|---|---|
+| Avisos precisam ser encontráveis depois que passam no grupo. | Uso recorrente de WhatsApp; informação perdida em mensagens. | Feed pesquisável com categorias, data e estado do comunicado. |
+| “Ver o aviso” não basta: a pessoa precisa entender o próximo passo. | Dúvidas sobre ACC, matrícula, créditos, documentos e optativas. | Detalhe com resumo, requisitos, prazo, fonte e setor. |
+| Oportunidades não podem ficar restritas à rede informal. | Relatos de dificuldade em projetos e perda de participação em programas. | Catálogo de oportunidades com filtros e link para edital. |
+| Internet e acessibilidade devem estar no início do projeto. | Conexão instável e uma necessidade visual registrada. | Interface leve, contraste, texto claro e avaliação offline/acessível. |
+| Contato institucional precisa ser confiável. | Números desatualizados/sem resposta e coordenação como intermediária. | Mostrar responsável, horário e alternativas de contato, após validação. |
 
-As entrevistas foram realizadas presencialmente com autorização dos participantes e registradas em áudio para garantir a fidelidade das informações coletadas durante a pesquisa. Os registros foram utilizados exclusivamente para a transcrição e síntese das respostas, preservando a identidade dos participantes.
+## 3.8 Limitações e próximos passos da pesquisa
 
-Os registros em áudio das entrevistas encontram-se disponíveis no link abaixo:
+- Amostra de quatro usuários, com seleção por conveniência e sem pretensão de representar todos os cursos ou unidades.
+- Uma entrevista não detalhou em profundidade preferências de acessibilidade; é necessária nova conversa voluntária e avaliação com a própria pessoa.
+- Não foram observados usuários executando tarefas nos sistemas atuais.
+- É necessária validação com coordenações, coordenação administrativa, setores responsáveis pelos editais e equipe técnica da UFAM.
+- Antes de priorizar notificações e conteúdo offline, testar protótipo com conexão limitada e preferências dos usuários.
 
-📁 Pasta com os registros das entrevistas:
-  [**Áudios das entrevistas**](https://drive.google.com/drive/folders/1e32LLpkI5AvfFIIeLxCwTxvjaGn7FIAZ?usp=sharing)
+## 3.9 Proteção das pessoas participantes
 
-Além disso, foram coletados os Termos de Consentimento Livre e Esclarecido (TCLE), que que serão entregue pelo classroom.
+Os códigos U-01 a U-04 e R-01 substituem os nomes próprios. Não foram incluídos telefones, e-mails ou imagens pessoais. A equipe deve conservar os arquivos originais com acesso restrito e obter autorização antes de anexar evidências adicionais.

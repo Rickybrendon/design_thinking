@@ -1,169 +1,129 @@
 # 4. HTAs — Hierarchical Task Analysis
 
-## Orientação
+O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa. Os pares visuais abaixo colocam **o objetivo à esquerda** e **a decomposição da tarefa à direita**, como solicitado. Cada plano define uma sequência principal e alternativas de recuperação.
 
-O TP2 exige no mínimo cinco HTAs, cada um ligado a um objetivo do mapa. O mapa correspondente e o HTA devem aparecer lado a lado, com consistência conceitual. O repositório também precisa descrever propósito, tarefas, subtarefas, decisões e contribuição para o fluxo.
+## Visão geral de alinhamento
 
-> **Status:** modelos iniciais para uma proposta de interface. Revisar depois de validar os objetivos com usuários e confirmar as fontes oficiais de informação.
-
-## Convenção de leitura
-
-- `0` representa a tarefa principal.
-- `1`, `2`, `3` representam subtarefas.
-- `1.1`, `1.2` representam decomposições.
-- O plano informa a ordem e as condições de execução.
+| HTA | Objetivo do mapa | Persona/papel principal | Resultado esperado |
+|---|---|---|---|
+| 01 | Acessar comunicados confiáveis | EC / EA / EG | Encontrar e interpretar um aviso com fonte e validade. |
+| 02 | Acompanhar datas acadêmicas | EC / EA | Entender e acompanhar um prazo por lembrete. |
+| 03 | Descobrir projetos e bolsas | EC / EA; EG para pós/oportunidades | Encontrar oportunidade e conferir critérios na fonte. |
+| 04 | Entender e acessar serviços acadêmicos | EC / EA | Compreender orientação e próximo passo. |
+| 05 | Identificar canal de atendimento confiável | EC / EA | Localizar setor e canal atualizado para dúvida. |
 
 ---
 
-## HTA 01 — Consultar datas e prazos acadêmicos
+## HTA 01 — Consultar comunicado oficial
 
-**Objetivo relacionado:** O1.1 — Consultar datas e prazos acadêmicos (mapa P1/P2).  
-**Propósito:** permitir que o usuário localize e compreenda datas acadêmicas apresentadas na proposta.
+![Objetivo e HTA 01 lado a lado](imagens/hta-01-par.svg)
 
-| Mapa de objetivos (lado esquerdo) | HTA (lado direito) |
+**Propósito.** Ajudar a pessoa a localizar um comunicado e avaliar se ele é aplicável e atual. O detalhe deve expor fonte, data e validade, pois os relatos descrevem mensagens perdidas e links que podem falhar.
+
+**Decomposição.**
+
+- **1.0** Localizar um comunicado.
+- **1.1** Abrir a área de avisos.
+- **1.2** Escolher categoria ou usar a busca.
+- **1.3** Analisar lista por data e relevância.
+- **1.4** Abrir um comunicado.
+- **1.5** Conferir fonte, publicação e validade.
+- **1.6** Abrir a fonte institucional quando necessário.
+
+**Plano 0.** Executar 1.1–1.5; opcionalmente executar 1.2 antes de 1.3. Se o comunicado estiver expirado, mostrar estado “encerrado” e não tratá-lo como atual. Se o link falhar, apresentar resumo salvo (quando existir), indicar a falha e oferecer nova tentativa.
+
+**Decisões e exceções.** A pessoa pode navegar por categoria ou busca. Se nenhum resultado for encontrado, oferecer limpar filtros e consultar categorias relacionadas. Se a fonte não estiver validada, o aviso não deve receber selo de oficial.
+
+## HTA 02 — Organizar prazo e lembrete
+
+![Objetivo e HTA 02 lado a lado](imagens/hta-02-par.svg)
+
+**Propósito.** Permitir que o estudante acompanhe datas acadêmicas sem depender apenas de mensagens repetidas no WhatsApp.
+
+**Decomposição.**
+
+- **2.0** Acompanhar um prazo acadêmico.
+- **2.1** Abrir calendário ou comunicado.
+- **2.2** Identificar data, horário e ação exigida.
+- **2.3** Verificar se a data foi alterada.
+- **2.4** Salvar lembrete pessoal.
+- **2.5** Escolher antecedência e canal.
+- **2.6** Revisar ou remover o lembrete.
+
+**Plano 0.** Executar 2.1–2.4; se desejar, executar 2.5. Revisar ou remover com 2.6 quando necessário. Se a data oficial mudar, sinalizar atualização e solicitar confirmação do lembrete.
+
+**Decisões e exceções.** O aplicativo diferencia “salvei um lembrete” de “realizei minha matrícula/inscrição”. O lembrete deve apontar sua fonte e registrar se a data mudou; qualquer notificação futura depende de integração técnica validada.
+
+## HTA 03 — Descobrir projetos e bolsas
+
+![Objetivo e HTA 03 lado a lado](imagens/hta-03-par.svg)
+
+**Propósito.** Tornar mais fácil descobrir pesquisa, extensão, monitoria, bolsas e oportunidades que, segundo os participantes, podem não chegar a todos. Para egressos, o mesmo catálogo pode receber uma categoria de pós-graduação/oportunidades, após validação.
+
+**Decomposição.**
+
+- **3.0** Encontrar oportunidade adequada.
+- **3.1** Abrir a área de oportunidades.
+- **3.2** Selecionar tipo (pesquisa, extensão, monitoria, bolsa).
+- **3.3** Filtrar por curso/área ou prazo.
+- **3.4** Abrir detalhes da oportunidade.
+- **3.5** Conferir requisitos, responsável e prazo.
+- **3.6** Acessar instruções oficiais de inscrição.
+
+**Plano 0.** Executar 3.1–3.4; então 3.5 e 3.6. A plataforma apenas organiza e encaminha para o canal responsável.
+
+**Decisões e exceções.** Se não houver confirmação de elegibilidade, exibir “consulte o edital/responsável”. Não inferir critério de curso, coeficiente ou disponibilidade de vaga. O anúncio deve ter data de atualização e prazo de encerramento.
+
+## HTA 04 — Entender serviço acadêmico
+
+![Objetivo e HTA 04 lado a lado](imagens/hta-04-par.svg)
+
+**Propósito.** Apoiar estudantes que relataram dúvidas sobre matrícula, ACC, créditos, optativas, aproveitamento de estudos, colação e documentos.
+
+**Decomposição.**
+
+- **4.0** Resolver uma dúvida de serviço.
+- **4.1** Abrir guia de serviços.
+- **4.2** Selecionar serviço (matrícula, ACC, colação etc.).
+- **4.3** Ler resumo e pré-requisitos.
+- **4.4** Consultar passo a passo e documentos.
+- **4.5** Identificar setor responsável.
+- **4.6** Abrir canal institucional para concluir.
+
+**Plano 0.** Executar 4.1–4.5; se a dúvida persistir, executar 4.6. Regras, documentos e prazos precisam ser confirmados na fonte oficial.
+
+**Decisões e exceções.** Guias devem mostrar a data de revisão. Quando não houver conteúdo validado, informar que a orientação está pendente e encaminhar para o setor apropriado, sem inventar procedimentos.
+
+## HTA 05 — Pedir orientação ao setor
+
+![Objetivo e HTA 05 lado a lado](imagens/hta-05-par.svg)
+
+**Propósito.** Reduzir a dependência de números de contato desatualizados ou de a coordenação servir como intermediária. A pessoa precisa identificar quem responde pelo assunto e qual canal está vigente.
+
+**Decomposição.**
+
+- **5.0** Buscar orientação institucional.
+- **5.1** Abrir contatos/ajuda.
+- **5.2** Escolher assunto ou setor.
+- **5.3** Verificar horário, canal e responsável.
+- **5.4** Escolher contato disponível.
+- **5.5** Preparar contexto e anexos necessários.
+- **5.6** Registrar protocolo ou retorno, quando existir.
+
+**Plano 0.** Executar 5.1–5.4 e então 5.5. Executar 5.6 somente se o canal externo disponibilizar protocolo ou confirmação.
+
+**Decisões e exceções.** Se o contato estiver desatualizado ou não responder, oferecer alternativa previamente validada. Não simular envio de solicitação nem exibir dados pessoais de servidores.
+
+## Como os HTAs orientam o protótipo
+
+| Padrão que se repete | Decisão no protótipo |
 |---|---|
-| O1.1 — Consultar datas e prazos acadêmicos | 0. Consultar calendário. 1. Acessar a seção Calendário. 2. Escolher período ou categoria, se houver filtro. 3. Visualizar os eventos apresentados. 4. Abrir um evento para ler detalhes. 5. Conferir fonte/data de atualização, quando disponíveis. |
+| A pessoa precisa saber onde está e qual é o próximo passo. | Títulos descritivos e hierarquia visual constante. |
+| A informação pode estar vencida ou ter sido alterada. | Fonte, publicação, atualização e validade em campos separados. |
+| A rede pode falhar. | Mensagens de recuperação e proposta de cache identificada. |
+| A tarefa pode terminar fora do aplicativo. | Rótulo claro de encaminhamento; não prometer operação externa. |
+| A pessoa pode ter necessidades de acessibilidade. | Rótulos textuais, contraste, foco visível e não depender só de cor. |
 
-```mermaid
-flowchart TD
-  T0[0. Consultar calendário]
-  T0 --> T1[1. Abrir Calendário]
-  T0 --> T2[2. Selecionar período/categoria]
-  T0 --> T3[3. Visualizar eventos]
-  T0 --> T4[4. Abrir detalhe]
-  T0 --> T5[5. Conferir fonte e atualização]
-```
+## Nota de método
 
-**Plano:** 1 → 2 (opcional) → 3 → 4 (se precisar de detalhes) → 5. Se não houver eventos, apresentar mensagem clara e informar o período consultado.
-
-**Decisões:** filtro opcional; evento sem detalhes; informação sem data de atualização. Não exibir como oficial informação cuja fonte não foi confirmada.
-
-**Contribuição para a interação:** dá ao usuário uma visão organizada do calendário e permite avaliar a confiabilidade temporal do conteúdo.
-
----
-
-## HTA 02 — Localizar comunicado
-
-**Objetivo relacionado:** O1.2 — Localizar comunicados relevantes (mapa P1/P2).  
-**Propósito:** ajudar o usuário a encontrar avisos e compreender seu conteúdo.
-
-| Mapa de objetivos (lado esquerdo) | HTA (lado direito) |
-|---|---|
-| O1.2 — Localizar comunicados relevantes | 0. Consultar comunicados. 1. Acessar Avisos. 2. Percorrer a lista ou usar busca/filtro, se disponível. 3. Selecionar comunicado. 4. Ler conteúdo e data. 5. Identificar fonte e ação indicada. |
-
-```mermaid
-flowchart TD
-  T0[0. Consultar comunicados]
-  T0 --> T1[1. Abrir Avisos]
-  T0 --> T2[2. Buscar ou filtrar]
-  T0 --> T3[3. Selecionar comunicado]
-  T0 --> T4[4. Ler conteúdo e data]
-  T0 --> T5[5. Ver fonte e orientação]
-```
-
-**Plano:** 1 → (2 opcional) → 3 → 4 → 5. Se nenhum resultado aparecer, oferecer limpeza dos filtros e retorno à lista.
-
-**Decisões:** busca sem resultado; aviso arquivado; conteúdo com anexo/link externo; fonte indisponível.
-
-**Contribuição para a interação:** organiza a descoberta e reduz ambiguidade sobre origem e validade do comunicado.
-
----
-
-## HTA 03 — Encontrar orientação sobre serviço acadêmico
-
-**Objetivo relacionado:** O1.3 — Encontrar orientação de um serviço (mapa P1/P2).  
-**Propósito:** apresentar caminhos para que o estudante descubra onde consultar requisitos e procedimentos de serviços.
-
-| Mapa de objetivos (lado esquerdo) | HTA (lado direito) |
-|---|---|
-| O1.3 — Encontrar orientação de serviço | 0. Encontrar orientação. 1. Acessar Serviços. 2. Escolher categoria. 3. Selecionar serviço. 4. Ler descrição, requisitos e documentos informados. 5. Seguir o canal oficial indicado. |
-
-```mermaid
-flowchart TD
-  T0[0. Encontrar orientação]
-  T0 --> T1[1. Abrir Serviços]
-  T0 --> T2[2. Escolher categoria]
-  T0 --> T3[3. Selecionar serviço]
-  T0 --> T4[4. Ler requisitos e orientações]
-  T0 --> T5[5. Acessar canal oficial indicado]
-```
-
-**Plano:** 1 → 2 → 3 → 4 → 5. Se a orientação estiver incompleta ou desatualizada, não simular protocolo; informar que é necessário confirmar no canal oficial.
-
-**Decisões:** categoria desconhecida; requisitos ausentes; link indisponível; procedimento sujeito a atualização.
-
-**Contribuição para a interação:** diferencia orientação informativa de realização efetiva de um serviço, evitando prometer transações que a proposta não oferece.
-
----
-
-## HTA 04 — Acompanhar informação importante
-
-**Objetivo relacionado:** O1.4 — Acompanhar informação importante (mapa P2).  
-**Propósito:** permitir que o usuário marque ou mantenha à vista uma informação, se a pesquisa confirmar essa necessidade e se a solução conceitual incluir esse recurso.
-
-| Mapa de objetivos (lado esquerdo) | HTA (lado direito) |
-|---|---|
-| O1.4 — Acompanhar informação importante | 0. Acompanhar informação. 1. Abrir calendário ou comunicado. 2. Escolher opção de salvar/lembrete (recurso proposto, sujeito à validação). 3. Definir preferência disponível. 4. Confirmar. 5. Consultar itens salvos. |
-
-```mermaid
-flowchart TD
-  T0[0. Acompanhar informação]
-  T0 --> T1[1. Abrir evento/comunicado]
-  T0 --> T2[2. Escolher salvar/lembrete]
-  T0 --> T3[3. Definir preferência]
-  T0 --> T4[4. Confirmar]
-  T0 --> T5[5. Consultar itens salvos]
-```
-
-**Plano:** recurso opcional e sujeito à validação. Caso não seja confirmado como necessidade, remover este HTA e substituí-lo por outro objetivo demonstrado na pesquisa.
-
-**Decisões:** permissão de notificação; lembrete indisponível; item já salvo; usuário desativa notificações.
-
-**Contribuição para a interação:** oferece continuidade entre consulta e acompanhamento sem presumir que notificações sejam desejadas por todos.
-
----
-
-## HTA 05 — Ajustar a experiência de acessibilidade
-
-**Objetivo relacionado:** O1.5 — Ajustar a experiência de acesso (mapa P3).  
-**Propósito:** representar como uma pessoa pode localizar e utilizar opções de apresentação acessível, que deverão ser definidas a partir das necessidades pesquisadas.
-
-| Mapa de objetivos (lado esquerdo) | HTA (lado direito) |
-|---|---|
-| O1.5 — Ajustar a experiência de acesso | 0. Ajustar acesso. 1. Abrir Acessibilidade/Configurações. 2. Identificar opções disponíveis. 3. Escolher ajuste (ex.: tamanho do texto/contraste, se validado). 4. Visualizar a alteração. 5. Manter ou desfazer ajuste. |
-
-```mermaid
-flowchart TD
-  T0[0. Ajustar acesso]
-  T0 --> T1[1. Abrir Acessibilidade]
-  T0 --> T2[2. Consultar opções]
-  T0 --> T3[3. Selecionar ajuste]
-  T0 --> T4[4. Visualizar alteração]
-  T0 --> T5[5. Manter ou desfazer]
-```
-
-**Plano:** 1 → 2 → 3 → 4 → 5. As opções devem ser testadas com usuários; não presumir que um único ajuste atende a todas as necessidades.
-
-**Decisões:** opção incompatível; preferência não aplicada; necessidade de tecnologia assistiva; alternativa para retornar à configuração anterior.
-
-**Contribuição para a interação:** torna a personalização perceptível e reversível e orienta a equipe a considerar diferentes formas de acesso.
-
----
-
-## Tabela de consistência entre objetivos e HTAs
-
-| Objetivo do mapa | HTA | Relação |
-|---|---|---|
-| O1.1 Consultar datas e prazos | HTA 01 | O objetivo é decomposto na consulta do calendário. |
-| O1.2 Localizar comunicados | HTA 02 | O objetivo é decomposto na busca e leitura de avisos. |
-| O1.3 Encontrar orientação de serviço | HTA 03 | O objetivo é decomposto na descoberta de serviços e encaminhamento. |
-| O1.4 Acompanhar informação | HTA 04 | O objetivo é decomposto em salvar/acompanhar, se validado. |
-| O1.5 Ajustar experiência de acesso | HTA 05 | O objetivo é decomposto na configuração de acessibilidade. |
-
-## Revisões necessárias após a pesquisa
-
-- Confirmar se os cinco objetivos são relevantes para usuários reais.
-- Substituir ou remover objetivo não sustentado por evidência.
-- Confirmar se os fluxos são compatíveis com a realidade institucional.
-- Incluir fonte e atualização dos dados nos fluxos em que isso for necessário.
-- Atualizar os mapas para que cada HTA permaneça diretamente associado ao objetivo correspondente.
+Os HTAs modelam tarefas pretendidas para o sistema proposto. Não significam que a plataforma exista ou que os fluxos tenham sido testados. As etapas dependentes de fontes, notificações, integração e canais institucionais continuam condicionadas à validação.

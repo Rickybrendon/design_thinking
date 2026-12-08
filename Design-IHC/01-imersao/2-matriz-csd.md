@@ -1,58 +1,51 @@
-# 2. Matriz CSD — Campus em Dia
+# 2. Matriz CSD — Certezas, Suposições e Dúvidas
 
-## Objetivo
+A matriz foi construída depois da leitura do briefing e das quatro entrevistas com usuários. **Certezas** são afirmações sustentadas pelos materiais; **suposições** são hipóteses de solução; **dúvidas** exigem investigação. A separação evita tratar ideias de design como resultados de pesquisa.
 
-A **Matriz CSD (Certezas, Suposições e Dúvidas)** abaixo foi consolidada a partir das certezas, suposições identificadas no Briefing com o cliente, servindo como guia estruturado para a elaboração da Pesquisa Complementar com os usuários finais em Itacoatiara (AM).
+![Matriz CSD visual](imagens/matriz-csd.svg)
 
-## Matriz inicial
+## C — Certezas sustentadas pelas respostas
 
-| 🟢 — Certezas (com evidência) | 🟡 — Suposições (a validar) | 🔴 — Dúvidas (investigar) |
+1. WhatsApp foi citado como canal de informação por todos os quatro usuários entrevistados (três estudantes e uma pessoa egressa).
+2. Instagram também foi mencionado por três estudantes em curso.
+3. Três dos quatro usuários relataram dificuldades ligadas a projetos, oportunidades ou sua divulgação.
+4. Três dos quatro participantes mencionaram internet/conexão como barreira.
+5. A pessoa egressa relatou dificuldade para compreender matrícula, optativas e participação em projetos; também relatou ter deixado de participar de PIBIC/PIBEX por falta de informação.
+6. Uma entrevista registrou necessidade de acessibilidade visual como “Baixa Visão (daltônico)”; o tipo específico de necessidade deve ser confirmado com a pessoa, se houver nova conversa.
+7. O representante relatou mensagens importantes perdidas em grupos, dificuldade de acesso a links/páginas, e maior dificuldade entre ingressantes.
+8. Os estudantes usam diferentes combinações de WhatsApp, Instagram, eCampus, coordenação presencial, Google Agenda e aplicativos de notas.
+
+## S — Suposições a testar
+
+1. Uma página inicial com avisos prioritários e categorias pode reduzir a dispersão.
+2. Fonte, data e validade visíveis podem aumentar confiança e reduzir informação desencontrada.
+3. Lembretes configuráveis podem ser mais úteis que a repetição manual de mensagens em grupos.
+4. Uma seção de oportunidades com filtro por curso/área pode facilitar a descoberta de projetos e bolsas.
+5. Guias de serviço com passo a passo e identificação do setor podem reduzir dúvidas repetidas.
+6. Cache local de avisos essenciais pode ajudar em períodos de conexão ruim.
+7. Controles de contraste, escala de texto, foco e rótulos explícitos podem tornar a interface mais acessível.
+
+## D — Dúvidas que orientam novas validações
+
+1. Quem será responsável por publicar, revisar e retirar comunicados?
+2. Como tratar avisos alterados, cancelados ou expirados?
+3. O que deve funcionar offline: lista, detalhe, arquivos, busca ou somente conteúdo salvo?
+4. Como autenticar sem coletar mais dados pessoais que o necessário?
+5. Que padrões de acessibilidade são prioritários para a pessoa que relatou necessidade visual?
+6. Quais setores aceitam contato digital e quais dados de atendimento podem ser expostos?
+7. Qual é a melhor forma de encaminhar para eCampus, SEI e portais sem duplicar operações?
+8. Estudantes preferem notificações push, e-mail, agenda ou um resumo periódico configurável?
+
+## Priorização para a pesquisa complementar
+
+| Questão | Evidência que falta | Como investigar |
 |---|---|---|
-| O trabalho acadêmico será desenvolvido no contexto UFAM/ICET. Evidência: definição do escopo pela equipe. | Algumas informações podem estar distribuídas por diferentes canais. | Quais canais os estudantes realmente utilizam? |
-| O projeto é uma proposta acadêmica de design, não um aplicativo oficial da UFAM. | Estudantes ingressantes podem ter mais dificuldade para identificar os canais corretos. | Quais informações são mais difíceis de localizar? |
-| O público de investigação inclui estudantes do ICET. | Prazos e eventos podem ser acompanhados por métodos diferentes (agenda, mensagens, sistemas). | Como os estudantes acompanham datas e prazos? |
-| O TP2 exige briefing, matriz CSD, pesquisa, personas PATHY, metamensagem, mapas de objetivos, HTAs e sketches. | Uma visão organizada de comunicados pode reduzir o esforço de busca. | O que os estudantes considerariam útil em uma central de avisos? |
-| O enunciado exige ao menos três personas e uma delas deve representar necessidade de acessibilidade. | Diferentes perfis podem precisar de modos de apresentação distintos. | Quais barreiras de acessibilidade aparecem no uso dos canais atuais? |
-| O enunciado exige ao menos cinco HTAs e cinco esboços de telas. | Uma área de serviços com orientações pode facilitar a descoberta de procedimentos. | Quais serviços e orientações são mais procurados? |
+| Hierarquia de avisos | Quais categorias são mais urgentes e mais consultadas? | Entrevista e ordenação de cartões com estudantes. |
+| Oportunidades | Quais filtros e informações são indispensáveis? | Entrevista com estudantes e consulta ao setor responsável. |
+| Serviços | Quais etapas geram dúvidas mais frequentes? | Entrevista com ingressantes/coordenação; análise de documentos oficiais. |
+| Acessibilidade | Quais ajustes são realmente necessários? | Sessão de avaliação participativa com a pessoa, sem presumir preferências. |
+| Conectividade | Quais recursos são usados sem sinal? | Teste de protótipo em cenário de conexão limitada. |
 
-## Matriz pós-briefing
+## Rastreamento
 
-| Categoria | Item confirmado/hipótese/pergunta | Fonte ou evidência | Situação (aberta/confirmada/rejeitada) |
-|---|---|---|---|
-| C | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| S | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-| D | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-
-
-### 🟢 Certezas (Fatos confirmados que guiam o projeto)
-- **Dores do Locador:** O maior receio de quem possui ferramentas paradas é a não devolução, avarias por mau uso, sujeira e a falta de canais reais para ressarcimento.
-- **Insegurança do Padrão Prévio:** Grupos de WhatsApp e Facebook Marketplace em Itacoatiara falham por não possuírem verificação de identidade, contratos formais ou garantias financeiras.
-- **Exigência de Mecanismos de Confiança:** É indispensável integrar validação documental (RG/CNH com selfie), contrato digital em PDF e garantias financeiras proporcionais.
-- **Barreiras de Acessibilidade:** O público local de menor letramento digital e pessoas mais velhas enfrentam dificuldades severas com letras pequenas, textos longos, ícones sem rótulos textuais e botões muito próximos.
-- **Demandas de Interface Acessível:** O aplicativo precisa obrigatoriamente de botões grandes (ícone + texto), alto contraste, fluxo passo a passo, linguagem simples e atalho de suporte via WhatsApp.
-
-### 🟡 Suposições (Hipóteses a serem validadas)
-- **Adesão dos Locatários:** Supomos que trabalhadores autônomos e moradores locais preferem alugar equipamentos por diária no aplicativo a comprar itens caros para uso pontual.
-- **Pagamento Retido (Estilo OLX):** Supomos que manter o valor do aluguel e a caução retidos na plataforma (via Pix ou Cartão) até a devolução intacta do item gera segurança mútua.
-- **Logística Presencial Segura:** Supomos que a retirada e entrega de equipamentos pesados ou itens de eventos serão combinadas presencialmente entre as partes com confirmação por código/foto no app.
-- **Arquitetura Leve:** Supomos que uma interface limpa e sem elementos pesados evitará travamentos em celulares simples e sob oscilações de internet móvel na região.
-
-### 🔴 Dúvidas (Questões investigadas na Pesquisa Complementar)
-- **Aceitação da Vistoria:** Os locatários acharão tranquilo ou burocrático ter que tirar fotos e preencher um checklist do equipamento na entrega e na devolução?
-- **Capacidade de Caução e Pagamento:** Como equilibrar a proteção financeira do locador (caução) sem impedir o acesso de trabalhadores que não possuem limite alto no cartão de crédito?
-- **Mediação de Conflitos:** O que os usuários esperam visualizar na tela para se defender caso haja contestação de danos na devolução?
-- **Hábitos e Rotina (PATHY):** Como diferentes perfis de moradores e trabalhadores de Itacoatiara lidam com cadastros e navegação em aplicativos no dia a dia?
-
-## Perguntas priorizadas para a pesquisa com estudantes
-
-- Quais canais são consultados para encontrar informações acadêmicas?
-- Qual informação o estudante procura com maior frequência?
-- Conte uma situação recente em que foi difícil localizar uma informação.
-- Como acompanha datas e prazos?
-- Quais barreiras de acesso, leitura, navegação ou conectividade encontra?
-- Que solução utiliza atualmente para contornar essas dificuldades?
-
-## Resultado da revisão
-
-[APÓS A PESQUISA, DESCREVER QUAIS SUPOSIÇÕES FORAM CONFIRMADAS, REJEITADAS OU PERMANECERAM EM ABERTO.]
-
+As afirmações numéricas usam apenas os quatro relatos de usuários do arquivo `Respostas IHC.docx`; a entrevista do representante é analisada separadamente e não entra no denominador. Amostra pequena e não probabilística: resultados indicam temas recorrentes, não percentuais generalizáveis para a UFAM.

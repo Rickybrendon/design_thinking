@@ -1,104 +1,67 @@
-# 1. Protótipos de baixa fidelidade — Sketches
+# 1. Sketches — protótipos de baixa fidelidade
 
-## Objetivo
+O enunciado solicita cinco esboços de telas reais, de baixa fidelidade e sem interação, com duas versões alternativas para algumas telas. Foram elaborados **seis esboços**, incluindo as alternativas A/B da tela inicial. As imagens são wireframes conceituais: não representam uma interface final nem estão conectadas a sistemas da UFAM.
 
-Apresentar esboços de telas reais da proposta Campus em Dia, ainda sem interação implementada. Os sketches são de baixa fidelidade, feitos como wireframes estáticos. O TP2 pede cinco esboços e duas versões alternativas para algumas telas, considerando usabilidade, comunicabilidade e experiência do usuário.
+## Tela 1A — Home com painel de prioridades
 
-> **Status:** primeira proposta visual. As telas não representam um produto implementado, não contêm dados institucionais reais e precisam ser revisadas após pesquisa e validação.
+![Sketch 1A](imagens/sketch-home-a.png)
 
-## Convenções visuais
+**Ideia:** destacar mensagem inicial, busca, quatro áreas principais e comunicados prioritários.
 
-- Preto/cinza: estrutura, campos e áreas clicáveis representadas sem funcionalidade.
-- Texto genérico: conteúdo ilustrativo, não comunicado real.
-- Barra inferior: navegação conceitual a validar.
-- Fonte, contraste e espaçamento devem ser avaliados em testes; o wireframe, isoladamente, não comprova acessibilidade.
+**Usabilidade:** reduz a quantidade de escolhas e destaca tarefas frequentes. **Comunicabilidade:** a fonte e a atualização aparecem nos cartões. **UX:** sensação de orientação e previsibilidade.
 
-## Tela 1A — Início (alternativa A)
+## Tela 1B — Home com feed cronológico (alternativa)
 
-Prioriza acesso direto às quatro áreas centrais.
+![Sketch 1B](imagens/sketch-home-b.png)
 
-![Tela inicial A](../EVIDENCIAS/sketches/tela-01-home-A.svg)
+**Ideia:** manter o mesmo conjunto de cartões, mas priorizar a ordem temporal.
 
-## Tela 1B — Início (alternativa B)
+**Comparação A/B:** a versão A facilita reconhecer áreas e prioridades; a versão B favorece quem procura o aviso mais recente. A versão A é a escolha inicial para prototipação porque as entrevistas mostram dispersão e excesso de mensagens; a ordem cronológica permanece como opção/filtro. A decisão ainda precisa ser validada em teste.
 
-Alternativa que prioriza a pesquisa geral e o próximo compromisso. Comparar A e B com usuários; não escolher apenas por preferência da equipe.
+## Tela 2 — Detalhe do comunicado
 
-![Tela inicial B](../EVIDENCIAS/sketches/tela-01-home-B.svg)
+![Sketch de detalhe](imagens/sketch-detalhe.png)
 
-## Tela 2 — Calendário acadêmico
+**Ideia:** mostrar categoria, prazo, público, fonte, publicação e atualização antes de encaminhar a pessoa para fora do aplicativo.
 
-Apresenta visão mensal e possibilidade conceitual de abrir um evento. Datas reais só devem aparecer após confirmação em fonte oficial.
+**Usabilidade:** evita que a pessoa precise abrir vários canais para entender o aviso. **Comunicabilidade:** separa prazo e data de publicação. **UX:** reduz incerteza com uma próxima ação explícita.
 
-![Tela calendário](../EVIDENCIAS/sketches/tela-02-calendario.svg)
+## Tela 3 — Agenda e lembretes
 
-## Tela 3A — Avisos (alternativa A)
+![Sketch de agenda](imagens/sketch-agenda.png)
 
-Lista de avisos por data e categoria.
+**Ideia:** calendário com marcadores acompanhados de texto/legenda e lista dos próximos prazos.
 
-![Tela avisos A](../EVIDENCIAS/sketches/tela-03-avisos-A.svg)
+**Usabilidade:** oferece visão mensal e lista. **Comunicabilidade:** a informação não depende apenas de pontos coloridos. **UX:** ajuda a planejar sem sugerir que o lembrete concluiu um serviço.
 
-## Tela 3B — Avisos (alternativa B)
+## Tela 4 — Oportunidades
 
-Alternativa que prioriza busca e filtros. Comparar entendimento e facilidade de localização.
+![Sketch de oportunidades](imagens/sketch-oportunidades.png)
 
-![Tela avisos B](../EVIDENCIAS/sketches/tela-03-avisos-B.svg)
+**Ideia:** explorar pesquisa, extensão, monitoria, bolsas e pós-graduação, com filtros e acesso às instruções oficiais.
 
-## Tela 4 — Serviços e orientações
+**Usabilidade:** reduz esforço de descoberta. **Comunicabilidade:** destaca requisitos e responsável. **UX:** amplia a visibilidade sem prometer vaga ou elegibilidade.
 
-Catálogo de categorias e acesso às orientações. Os nomes e procedimentos devem ser confirmados com fontes oficiais antes de inserir informações específicas.
+## Tela 5 — Guia de serviços
 
-![Tela serviços](../EVIDENCIAS/sketches/tela-04-servicos.svg)
+![Sketch de serviços](imagens/sketch-servicos.png)
 
-## Tela 5 — Acessibilidade e preferências
+**Ideia:** catálogo de serviços e dúvidas recorrentes, incluindo matrícula, ACC, aproveitamento, colação e documentos.
 
-Representa opções iniciais de tamanho de texto, contraste e leitura. A presença e a prioridade de cada recurso devem ser validadas com usuários com diferentes necessidades de acesso.
+**Usabilidade:** organiza temas por intenção. **Comunicabilidade:** cada item deve apresentar resumo, requisitos, data de revisão e setor. **UX:** reduz receio de fazer perguntas e deixa claro como pedir ajuda.
 
-![Tela acessibilidade](../EVIDENCIAS/sketches/tela-05-acessibilidade.svg)
+## Protótipo navegável adicional
 
-## Comparação das alternativas
+[Abrir protótipo HTML](prototipo-conecta-ufam.html) no navegador. É uma demonstração adicional de busca, filtro, detalhes e estado local de lembrete. O conteúdo é totalmente demonstrativo; nenhum aviso real é enviado e nenhum serviço externo é acessado. Esse protótipo não substitui os sketches de baixa fidelidade pedidos no enunciado.
 
-| Tela | Alternativa A | Alternativa B | Critérios para comparar |
-|---|---|---|---|
-| Início | Atalhos por seção | Busca/compromisso em destaque | Facilidade de descobrir as seções, esforço e clareza |
-| Avisos | Lista cronológica | Busca e filtros destacados | Tempo para encontrar aviso, compreensão e prevenção de erros |
+## Critérios transversais considerados
 
-## Avaliação qualitativa proposta
+- Hierarquia visual, títulos objetivos, agrupamento por tema e consistência da navegação.
+- Contraste, escala de texto, rótulos em ícones, foco visível e estados que não dependem apenas da cor.
+- Fonte, data, atualização, validade e setor responsável em conteúdos acadêmicos.
+- Respostas de erro compreensíveis e recuperação quando um link não está disponível.
+- Conteúdo leve e indicação de última sincronização para futuras validações em conexão limitada.
 
-Para cada alternativa, pedir que participantes expliquem o que acreditam poder fazer na tela. Registrar:
+## Decisões pendentes de avaliação
 
-- Se identificam o objetivo da tela sem explicação.
-- Se compreendem os rótulos e ícones.
-- Onde esperam encontrar cada informação.
-- O que causa dúvida ou sobrecarga.
-- Que alterações sugerem.
-
-## Princípios considerados
-
-### Usabilidade
-
-- Hierarquia e agrupamento das informações.
-- Rótulos consistentes e objetivos.
-- Caminhos previsíveis e possibilidade de voltar.
-- Prevenção e recuperação de erros.
-
-### Comunicabilidade
-
-- A tela deve deixar claro o que o sistema oferece.
-- A origem e a atualização da informação devem ser perceptíveis.
-- A ação seguinte deve estar compreensível.
-
-### Experiência do usuário
-
-- Reduzir sensação de desorientação.
-- Evitar excesso de conteúdo por tela.
-- Usar mensagens respeitosas e úteis.
-- Não prometer serviços ou integrações não confirmados.
-
-## Registro de validação dos sketches
-
-| Participante codificado | Tela/alternativa | Interpretação do participante | Dificuldade observada | Mudança proposta |
-|---|---|---|---|---|
-| [Uxx] | [PREENCHER] | [PREENCHER] | [PREENCHER] | [PREENCHER] |
-
-Preencher somente após sessão real de avaliação.
-
+A hierarquia da Home A versus Home B precisa ser testada com estudantes. Também devem ser avaliados os rótulos, a legibilidade com ampliação, o uso de contraste e os recursos específicos necessários à pessoa que relatou acessibilidade visual. Não foi realizada avaliação de usabilidade formal nesta etapa.

@@ -1,64 +1,29 @@
-# 3. Mapas de objetivos dos usuários — Campus em Dia
+# 3. Mapa de Objetivos dos usuários
 
-## Orientação
+O mapa expressa **o que** cada papel deseja alcançar, sem descrever operações ou sequências de passos. Os passos e planos ficam nos HTAs, conforme a distinção exigida pelo enunciado.
 
-O enunciado pede mapas **visuais**, rotulados por persona e com seus objetivos. Não devem incluir ainda operações ou planos detalhados; isso será feito nos HTAs. Os mapas abaixo são mapas iniciais e devem ser revisados após validar as personas com a pesquisa.
+![Mapa visual de objetivos](imagens/mapa-de-objetivos.svg)
 
-## Legenda
+## Papéis
 
-- **P1, P2, P3:** perfis/personas provisórios.
-- **Objetivo:** resultado que o usuário deseja alcançar, não a sequência de cliques.
-- Objetivos compartilhados aparecem em mais de um mapa.
+- **EC — Estudante em curso:** acompanha avisos, prazos, serviços e oportunidades durante a graduação.
+- **EA — Estudante com necessidade de acessibilidade visual:** compartilha objetivos acadêmicos, com necessidade de interface acessível confirmada a partir do relato U-03 e a detalhar em nova validação.
+- **EG — Egresso:** procura oportunidades de pós-graduação e mantém vínculo informacional após a formatura.
 
-## Mapa 1 — Persona 1: estudante ingressante (provisória)
+## Objetivos finais e instrumentais
 
-```mermaid
-flowchart LR
-  P1[Persona 1 — Ingressante] --> O1[Compreender informações acadêmicas]
-  O1 --> O11[Conhecer datas importantes]
-  O1 --> O12[Encontrar comunicados relevantes]
-  O1 --> O13[Entender onde buscar orientações]
-  O1 --> O14[Identificar canais oficiais]
-```
+| Grupo | Objetivo final | Objetivos instrumentais | Papéis | HTA relacionado |
+|---|---|---|---|---|
+| Informação acadêmica | Acessar comunicados confiáveis | Encontrar por tema/curso; entender fonte, data e validade | EC, EA, EG | HTA 01 |
+| Organização de prazos | Acompanhar datas acadêmicas | Consultar calendário; organizar lembretes; acompanhar alterações | EC, EA | HTA 02 |
+| Oportunidades | Descobrir projetos e bolsas | Explorar pesquisa, extensão, monitoria; compreender critérios | EC, EA | HTA 03 |
+| Serviços e acolhimento | Entender e acessar serviços acadêmicos | Compreender matrícula, ACC e documentos; identificar setor | EC, EA | HTA 04 e HTA 05 |
+| Vínculo após a graduação | Manter acesso a oportunidades após a formatura | Acompanhar pós-graduação e oportunidades profissionais | EG | HTA 03 (expansão do catálogo) |
 
-**Interpretação:** o perfil provisório busca compreender como localizar informações essenciais. Após a pesquisa, substituir objetivos que não forem sustentados por evidências.
+## Consistência entre mapa e HTAs
 
-## Mapa 2 — Persona 2: estudante com rotina conciliada (provisória)
+Cada HTA está vinculado a um objetivo explícito: HTA 01 corresponde a “Acessar comunicados confiáveis”; HTA 02 a “Acompanhar datas acadêmicas”; HTA 03 a “Descobrir projetos e bolsas”; HTA 04 a “Entender e acessar serviços acadêmicos”; e HTA 05 a “Identificar canal de atendimento confiável”. As relações são detalhadas lado a lado em `4-htas.md`.
 
-```mermaid
-flowchart LR
-  P2[Persona 2 — Rotina conciliada] --> O2[Organizar acompanhamento da vida acadêmica]
-  O2 --> O21[Consultar datas e prazos]
-  O2 --> O22[Encontrar avisos prioritários]
-  O2 --> O23[Localizar orientações de serviços]
-  O2 --> O24[Planejar a consulta de informações]
-```
+## Objetivos compartilhados
 
-**Interpretação:** o perfil provisório representa alguém que precisa conciliar atividades; a necessidade concreta deve ser confirmada com participantes.
-
-## Mapa 3 — Persona 3: usuário com necessidade de acessibilidade (provisória)
-
-```mermaid
-flowchart LR
-  P3[Persona 3 — Acessibilidade] --> O3[Consultar informações com autonomia]
-  O3 --> O31[Perceber e compreender conteúdos]
-  O3 --> O32[Navegar por seções com clareza]
-  O3 --> O33[Encontrar informações sem barreiras evitáveis]
-  O3 --> O34[Solicitar orientação quando necessário]
-```
-
-**Interpretação:** o perfil é um requisito do trabalho, mas o tipo de necessidade e os objetivos específicos precisam ser identificados com respeito e participação de usuários, sem inferências.
-
-## Matriz de rastreabilidade dos objetivos
-
-| ID | Objetivo do usuário | Persona | Será detalhado em HTA |
-|---|---|---|---|
-| O1.1 | Consultar datas e prazos acadêmicos | P1/P2 | HTA-01 |
-| O1.2 | Localizar comunicados relevantes | P1/P2 | HTA-02 |
-| O1.3 | Encontrar orientação de um serviço | P1/P2 | HTA-03 |
-| O1.4 | Acompanhar informação importante | P2 | HTA-04 |
-| O1.5 | Ajustar a experiência de acesso | P3 | HTA-05 |
-
-## Revisão após pesquisa
-
-[Registrar quais objetivos foram confirmados, alterados, unidos ou removidos e quais respostas/achados sustentam cada alteração.]
+Os códigos EC/EA/EG em uma mesma caixa indicam objetivos compartilhados. A representação não implica que todos os papéis tenham as mesmas preferências ou capacidades: por isso a persona de acessibilidade mantém requisitos específicos em paralelo.

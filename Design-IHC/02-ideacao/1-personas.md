@@ -1,142 +1,124 @@
 # 1. Personas — técnica PATHY
 
-## Orientação
+O enunciado solicita no mínimo três personas, uma delas com necessidade de acessibilidade, representadas em imagens e construídas com as dimensões PATHY. Os perfis a seguir são **personas compostas**: os nomes são fictícios e os padrões foram extraídos das entrevistas U-01 a U-04 e do briefing R-01. Não são retratos nem biografias literais dos participantes. Onde a entrevista não oferece evidência, o campo é assinalado como “não investigado” ou “hipótese a validar”.
 
-O enunciado exige pelo menos três personas, perfis distintos, imagens e preenchimento pelas dimensões da PATHY. Uma persona deve representar usuário com necessidade de acessibilidade. A página 12 do PDF apresenta as dimensões Q1–Q4, C1, P1–P2, E1–E7 e S1–S3.
+## Persona 1 — Caio, estudante que precisa organizar a rotina acadêmica
 
-> **Status deste arquivo:** estrutura de personas e perfis de investigação provisórios. Não são resultados de pesquisa nem descrição de pessoas reais. Depois da pesquisa, substituir as hipóteses pelos padrões encontrados. Não atribuir deficiência, condição de saúde ou característica pessoal sem declaração voluntária do participante.
+![Ilustração genérica da persona Caio](imagens/persona-1.png)
 
-## Dimensões PATHY — registrar em cada persona
+**Idade de referência:** 20 anos · **Papel:** estudante em curso · **Base empírica:** U-01 (perfil composto, não identificação real).
 
-- **Quem:** Q1 profissão; Q2 nível de escolaridade; Q3 como a pessoa se descreve; Q4 sonhos, medos, preocupações ou frustrações e por quê.
-- **Contexto:** C1 tarefas da rotina e aplicações usadas (web, mobile, desktop).
-- **Problemas:** P1 problemas da rotina que uma aplicação poderia resolver; P2 como a aplicação poderia ajudar.
-- **Experiências com tecnologia:** E1 partes dos aplicativos usados de que gosta e por quê; E2 partes de que não gosta e por quê; E3 dispositivos utilizados; E4 como aprende a utilizar uma aplicação nova; E5 prefere passo a passo ou atalhos; E6 como lembra melhor (imagens/representações gráficas, leitura ou áudio); E7 prefere interação e compartilhamento ou reserva.
-- **Soluções existentes:** S1 outras tecnologias usadas para resolver os problemas; S2 como ajudam; S3 características positivas/essenciais e negativas/dispensáveis.
+### QUEM (Who)
 
----
+Caio é estudante de graduação e procura informações acadêmicas em canais que já usa no dia a dia. Quer acompanhar provas, trabalhos, projetos e horários sem depender de uma sequência longa de mensagens. A principal frustração é não localizar informações importantes quando precisa delas. Ocupação profissional e situação familiar não foram investigadas.
 
-# Persona 1 — Estudante ingressante (perfil provisório)
+### CONTEXTO (Context)
 
-![Ilustração provisória da persona 1](../EVIDENCIAS/personas/persona-01.svg)
+Alterna entre WhatsApp, Instagram, contato no campus e sistemas universitários conforme o tipo de informação. Usa celular e ferramentas de organização, como Google Agenda e aplicativos de notas. A qualidade da conexão pode dificultar o acesso.
 
-**Nome fictício:** [DEFINIR APÓS PESQUISA]  
-**Idade:** [PREENCHER APÓS PESQUISA OU OMITIR]  
-**Código de evidência:** [VINCULAR A Uxx, SEM IDENTIFICAÇÃO]
+### PROBLEMAS (Problems)
 
-### Quem
-- Q1. Profissão: [PREENCHER COM BASE NA PESQUISA].
-- Q2. Escolaridade: [PREENCHER].
-- Q3. Como se descreve: [SÍNTESE DE RELATO REAL].
-- Q4. Sonhos/preocupações/frustrações e por quê: [SÍNTESE DE RELATO REAL].
+- **P1:** encontrar informações sobre projetos e atividades pode ser difícil.
+- **P2:** horários, provas e trabalhos aparecem em diferentes canais e precisam ser consultados rapidamente.
+- **Necessidade de design:** oferecer busca, filtros, calendário e fonte identificada.
 
-### Contexto
-- C1. Tarefas da rotina e aplicativos web/mobile/desktop usados: [PREENCHER COM DADOS].
+### EXPERIÊNCIAS COM TECNOLOGIA (Technology Experience)
 
-### Problemas
-- P1. Problemas da rotina que uma aplicação poderia ajudar a resolver: [PREENCHER COM EVIDÊNCIAS].
-- P2. Como a aplicação poderia ajudar: [PREENCHER COM NECESSIDADES RELATADAS].
+- **E1:** relata uso de Instagram e WhatsApp para notícias e avisos.
+- **E2:** usa Google Agenda e aplicativos de notas para organização.
+- **E3:** utiliza o celular; outros dispositivos não foram investigados.
+- **E4:** não investigado como aprende novos aplicativos.
+- **E5:** prefere algum fluxo específico (passo a passo ou alternativas) não foi investigado.
+- **E6:** preferência entre texto, áudio ou imagem não foi investigada.
+- **E7:** pergunta a colegas quando não encontra informação; preferências de compartilhamento digital não foram investigadas.
 
-### Experiências com tecnologia
-- E1. Partes de aplicativos de que gosta e por quê: [PREENCHER].
-- E2. Partes de que não gosta e por quê: [PREENCHER].
-- E3. Dispositivos utilizados: [PREENCHER].
-- E4. Como aprende uma aplicação nova: [PREENCHER].
-- E5. Prefere passo a passo ou atalhos: [PREENCHER].
-- E6. Como lembra melhor: imagens, leitura ou áudio: [PREENCHER].
-- E7. Prefere interagir/compartilhar ou manter reserva: [PREENCHER].
+### SOLUÇÕES EXISTENTES (Existing Solutions)
 
-### Soluções existentes
-- S1. Tecnologias já utilizadas para resolver os problemas: [PREENCHER].
-- S2. Como essas tecnologias ajudam: [PREENCHER].
-- S3. Características positivas/essenciais e negativas/dispensáveis: [PREENCHER].
+- **S1:** WhatsApp, Instagram, eCampus/portal conforme o serviço, Google Agenda e notas.
+- **S2:** mensagens de professores ajudam a acompanhar prazos; agenda e notas ajudam a organizar.
+- **S3:** a fragmentação de canais e a dificuldade em localizar projetos foram relatadas como limitações.
 
----
+## Persona 2 — Júlia, estudante com necessidade de acessibilidade visual
 
-# Persona 2 — Estudante com rotina conciliada (perfil provisório)
+![Ilustração genérica da persona Júlia](imagens/persona-2.png)
 
-![Ilustração provisória da persona 2](../EVIDENCIAS/personas/persona-02.svg)
+**Idade de referência:** 19 anos · **Papel:** estudante em curso · **Base empírica:** U-03. A entrevista registrou literalmente a indicação “Baixa Visão (daltônico)”; esta documentação não presume diagnóstico nem especifica o tipo de apoio sem nova validação.
 
-**Nome fictício:** [DEFINIR APÓS PESQUISA]  
-**Idade:** [PREENCHER APÓS PESQUISA OU OMITIR]  
-**Código de evidência:** [VINCULAR A Uxx, SEM IDENTIFICAÇÃO]
+### QUEM (Who)
 
-### Quem
-- Q1. Profissão: [PREENCHER].
-- Q2. Escolaridade: [PREENCHER].
-- Q3. Como se descreve: [PREENCHER].
-- Q4. Sonhos/preocupações/frustrações e por quê: [PREENCHER].
+Júlia é estudante de graduação e busca informações básicas, projetos, horários e datas. A entrevista aponta uma necessidade de acessibilidade visual e dificuldade diante de páginas muito carregadas e grupos com excesso de conversa. Preferências individuais e contextos de uso fora da universidade não foram investigados.
 
-### Contexto
-- C1. Tarefas da rotina e aplicativos web/mobile/desktop usados: [PREENCHER].
+### CONTEXTO (Context)
 
-### Problemas
-- P1. Problemas da rotina que uma aplicação poderia ajudar a resolver: [PREENCHER].
-- P2. Como a aplicação poderia ajudar: [PREENCHER].
+Utiliza WhatsApp, portal de comunicação, Instagram e aplicativos de notas. Também recorre a colegas e, conforme o assunto, ao campus. Relata limitações associadas à internet e à comunicação com professores.
 
-### Experiências com tecnologia
-- E1. Partes de aplicativos de que gosta e por quê: [PREENCHER].
-- E2. Partes de que não gosta e por quê: [PREENCHER].
-- E3. Dispositivos utilizados: [PREENCHER].
-- E4. Como aprende uma aplicação nova: [PREENCHER].
-- E5. Prefere passo a passo ou atalhos: [PREENCHER].
-- E6. Como lembra melhor: imagens, leitura ou áudio: [PREENCHER].
-- E7. Prefere interagir/compartilhar ou manter reserva: [PREENCHER].
+### PROBLEMAS (Problems)
 
-### Soluções existentes
-- S1. Tecnologias já utilizadas para resolver os problemas: [PREENCHER].
-- S2. Como essas tecnologias ajudam: [PREENCHER].
-- S3. Características positivas/essenciais e negativas/dispensáveis: [PREENCHER].
+- **P1:** localizar informações sobre projetos é difícil.
+- **P2:** interfaces poluídas e grupos com mensagens não acadêmicas dificultam encontrar o que importa.
+- **Necessidade de design:** contraste suficiente, textos legíveis, ícones acompanhados de rótulos, foco visível, ampliação e estados que não dependam apenas de cor.
 
----
+### EXPERIÊNCIAS COM TECNOLOGIA (Technology Experience)
 
-# Persona 3 — Usuário com necessidade de acessibilidade (perfil provisório)
+- **E1:** usa WhatsApp, portal e Instagram.
+- **E2:** relata aplicativos de notas e grupos para apoiar a organização.
+- **E3:** usa celular; outros dispositivos não foram investigados.
+- **E4:** não investigado.
+- **E5:** não investigado.
+- **E6:** preferência por leitura, áudio ou recursos específicos deve ser confirmada diretamente.
+- **E7:** pergunta a colegas quando não encontra informação; preferências de compartilhamento não foram investigadas.
 
-![Ilustração provisória da persona 3](../EVIDENCIAS/personas/persona-03.svg)
+### SOLUÇÕES EXISTENTES (Existing Solutions)
 
-**Nome fictício:** [DEFINIR APÓS PESQUISA]  
-**Necessidade de acessibilidade:** [REGISTRAR SOMENTE APÓS IDENTIFICAÇÃO VOLUNTÁRIA E COM RESPEITO À PRIVACIDADE]  
-**Código de evidência:** [VINCULAR A Uxx, SEM IDENTIFICAÇÃO]
+- **S1:** WhatsApp, portal de comunicação, Instagram e aplicativos de notas.
+- **S2:** notificações de professores ajudam a acompanhar prazos; colegas ajudam a resolver dúvidas.
+- **S3:** a estudante percebe o site como poluído e os grupos como fontes de ruído.
 
-### Quem
-- Q1. Profissão: [PREENCHER].
-- Q2. Escolaridade: [PREENCHER].
-- Q3. Como se descreve: [PREENCHER].
-- Q4. Sonhos/preocupações/frustrações e por quê: [PREENCHER].
+## Persona 3 — Marina, egressa que quer manter vínculo com oportunidades
 
-### Contexto
-- C1. Tarefas da rotina e aplicativos web/mobile/desktop usados: [PREENCHER].
+![Ilustração genérica da persona Marina](imagens/persona-3.png)
 
-### Problemas
-- P1. Barreiras na rotina digital que uma aplicação poderia ajudar a reduzir: [PREENCHER].
-- P2. Recursos de acessibilidade que poderiam ajudar: [PREENCHER].
+**Idade de referência:** 25 anos · **Papel:** egressa · **Base empírica:** U-04.
 
-### Experiências com tecnologia
-- E1. Partes de aplicativos de que gosta e por quê: [PREENCHER].
-- E2. Partes de que não gosta e por quê: [PREENCHER].
-- E3. Dispositivos e tecnologias assistivas utilizados (se informado voluntariamente): [PREENCHER].
-- E4. Como aprende uma aplicação nova: [PREENCHER].
-- E5. Prefere passo a passo ou atalhos: [PREENCHER].
-- E6. Como lembra melhor: imagens, leitura ou áudio, considerando suas preferências de acesso: [PREENCHER].
-- E7. Prefere interagir/compartilhar ou manter reserva: [PREENCHER].
+### QUEM (Who)
 
-### Soluções existentes
-- S1. Tecnologias já utilizadas para resolver os problemas: [PREENCHER].
-- S2. Como essas tecnologias ajudam: [PREENCHER].
-- S3. Características positivas/essenciais e negativas/dispensáveis: [PREENCHER].
+Marina concluiu a graduação em Matemática e Física em 2026. Durante o curso, teve dificuldade para compreender matrícula, optativas, disciplinas de outros cursos e participação em projetos de extensão. Deseja que estudantes recebam orientações compreensíveis e que egressos possam encontrar informações de pós-graduação e oportunidades após a formatura.
 
-## Síntese e rastreabilidade das personas
+### CONTEXTO (Context)
 
-| Persona | Participantes/achados que sustentam o perfil | Necessidade prioritária | Implicação de design |
+Durante a graduação, acompanhava o eCampus, grupos de WhatsApp e informações repassadas por professores. Para resolver dúvidas, procurava professores ou a coordenação acadêmica, inclusive presencialmente.
+
+### PROBLEMAS (Problems)
+
+- **P1:** regras e etapas acadêmicas não estavam suficientemente claras no momento em que precisava delas.
+- **P2:** não recebeu oportunidades de pós-graduação por canal estruturado após a formatura e relatou ter perdido participação em programas por falta de informação.
+- **Necessidade de design:** guias de serviços, histórico de comunicados, área de oportunidades e canal para egressos.
+
+### EXPERIÊNCIAS COM TECNOLOGIA (Technology Experience)
+
+- **E1:** usava WhatsApp e eCampus; também recebia orientações de professores em aula.
+- **E2:** não foram registrados aplicativos de organização específicos.
+- **E3:** dispositivo usado não foi explicitamente investigado.
+- **E4:** não investigado.
+- **E5:** não investigado.
+- **E6:** não investigado.
+- **E7:** valorizou diálogo com colegas e professores; preferências sobre compartilhamento em aplicativo não foram investigadas.
+
+### SOLUÇÕES EXISTENTES (Existing Solutions)
+
+- **S1:** grupos de WhatsApp, eCampus, contato direto com professores e coordenação.
+- **S2:** professores e colegas repassavam algumas informações; o eCampus era o canal usado para acompanhar a vida acadêmica.
+- **S3:** excesso de mensagens e contatos desatualizados dificultavam a comunicação; não havia canal explícito para notícias de pós-graduação após a formatura.
+
+## Síntese comparativa
+
+| Dimensão | Caio (U-01) | Júlia (U-03) | Marina (U-04) |
 |---|---|---|---|
-| Persona 1 | [Uxx, Uyy — APÓS PESQUISA] | [PREENCHER] | [PREENCHER] |
-| Persona 2 | [Uxx, Uyy — APÓS PESQUISA] | [PREENCHER] | [PREENCHER] |
-| Persona 3 | [Uxx, Uyy — APÓS PESQUISA] | [PREENCHER] | [PREENCHER] |
+| Objetivo central | Organizar rotina e encontrar projetos | Encontrar informações com acessibilidade | Entender processos e manter vínculo após a graduação |
+| Canais citados | WhatsApp, Instagram, agenda, notas | WhatsApp, portal, Instagram, notas | WhatsApp e eCampus |
+| Maior fricção | Projetos e informação dispersa | Sobrecarga visual e projetos | Matrícula, optativas, projetos e pós-formatura |
+| Implicação | Busca e calendário | Acessibilidade desde a base | Guias e área de egressos |
 
-## Como validar
+## Nota de fidelidade à PATHY
 
-1. Agrupar respostas semelhantes, sem copiar dados identificáveis.
-2. Identificar padrões de contexto, objetivos, problemas e soluções atuais.
-3. Construir personas que representem padrões observados, não pessoas inventadas.
-4. Garantir que a persona de acessibilidade decorra de necessidade identificada voluntariamente.
-5. Atualizar imagens, texto e rastreabilidade após a coleta.
+As dimensões utilizadas seguem o modelo apresentado no enunciado: **Quem**, **Contexto**, **Problemas**, **Experiências com Tecnologia** (E1–E7) e **Soluções Existentes** (S1–S3). Campos não investigados permanecem explicitamente sem resposta; não foram completados com suposições biográficas.

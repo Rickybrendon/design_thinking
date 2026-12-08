@@ -1,134 +1,99 @@
-# 1. Briefing com o cliente — Campus em Dia
+# 1. Briefing com o cliente
 
-## 1. Dados da reunião
-- **Data(s) e formato:** 09/11/2026 — Presencial (Itacoatiara - AM).
-- **Representante do cliente:** Potencial locador de equipamentos (Homem, 34 anos, eletricista autônomo com acervo de aproximadamente 1.000 ferramentas e maquinários).
-- **Integrantes da equipe presentes:** Kevily da Silva Oliveira.
+> **Objetivo:** compreender a demanda antes de definir a solução. Este documento registra a entrevista com um representante institucional e separa o que foi dito da interpretação de design. Participante identificado por código para preservar sua identidade no repositório.
 
-## . Objetivo
-
-Compreender a demanda inicial e o contexto do acesso dos estudantes às informações acadêmicas e aos serviços universitários. A conversa deve investigar o problema antes de definir funcionalidades ou decisões de interface.
-
-## . Identificação da reunião
+## 1.1 Registro da conversa
 
 | Campo | Registro |
 |---|---|
-| Código do participante | CLIENTE-01 (não usar nome no relatório público) |
-| Função/setor | [PREENCHER] |
-| Data | [PREENCHER] |
-| Horário inicial/final | [PREENCHER] |
-| Local/plataforma | [PREENCHER] |
-| Entrevistador(a) | [PREENCHER] |
-| Responsável pelas anotações | [PREENCHER] |
-| Participantes da equipe | [PREENCHER] |
-| Autorização para gravação | [SIM/NÃO — registrar consentimento] |
-| Autorização para fotografia | [SIM/NÃO — registrar consentimento] |
+| Código | R-01 |
+| Papel | Professor coordenador de curso de Sistemas de Informação |
+| Data | 04/12/2026 |
+| Horário informado | 16h |
+| Local | UFAM |
+| Fonte | Transcrição organizada no arquivo `Respostas IHC.docx`, pp. 1–5 |
+| Método | Entrevista semiestruturada, com dez perguntas abertas |
 
-## 5. Perguntas — condução da conversa
-As perguntas abaixo foram conduzidas de forma aberta e não diretiva, cobrindo os 8 tópicos de alinhamento do briefing para compreender a rotina, o gerenciamento de recursos e as dificuldades enfrentados na universidade:
+## 1.2 Roteiro utilizado
 
-## BLOCO A — Como as informações chegam aos estudantes?
+1. Por que seria importante melhorar o acesso dos estudantes às informações acadêmicas?
+2. Como os estudantes recebem atualmente os avisos e comunicados da universidade?
+3. Quais são as principais dificuldades dos estudantes para encontrar informações acadêmicas?
+4. Quais estudantes enfrentam mais dificuldades para acessar essas informações?
+5. Como os estudantes acompanham provas, trabalhos, matrículas, prazos e eventos?
+6. Os estudantes encontram dificuldades para acessar serviços como matrículas, documentos e declarações?
+7. Quais problemas deveriam ser resolvidos primeiro para melhorar a vida acadêmica?
+8. A universidade já utiliza algum site, sistema ou aplicativo para disponibilizar essas informações? O que poderia melhorar?
+9. Quais setores ou profissionais poderiam fornecer mais informações sobre esses serviços?
+10. Quais cuidados e limitações devemos considerar ao propor um aplicativo, principalmente em relação à internet, acessibilidade e segurança das informações?
 
-**1. Como os estudantes ficam sabendo das informações importantes da universidade?**
-
-*Complemento:* Essas informações são divulgadas por WhatsApp, e-mail, redes sociais, site, murais ou outros meios?
-
-**2. Os estudantes precisam procurar informações em vários lugares diferentes?**
-
-*Complemento:* Você poderia dar um exemplo de uma situação em que isso acontece?
-
-## BLOCO B — Quem utiliza esses serviços?
-
-**3. Quais pessoas mais precisam dessas informações e serviços da universidade?**
-
-**4. Os estudantes têm necessidades diferentes dependendo do período, da rotina ou de alguma necessidade de acessibilidade?**
-
-*Complemento:* Você percebe alguma dificuldade específica entre calouros, veteranos, estudantes que trabalham ou pessoas com deficiência?
-
-## BLOCO C — Quais são as dificuldades atuais?
-
-**5. Quais são as maiores dificuldades dos estudantes para encontrar informações da universidade?**
-
-**6. Como os estudantes ficam sabendo das datas de provas, trabalhos, matrículas e eventos?**
-
-**7. Já aconteceu de uma informação estar desatualizada, aparecer em vários lugares ou ser difícil de encontrar?**
-
-*Complemento:* Você poderia contar um exemplo?
-
-**8. Os estudantes encontram dificuldades para conseguir informações sobre documentos, matrículas, declarações e outros serviços acadêmicos?**
-
-## BLOCO D — O que precisa melhorar?
-
-**9. Na sua opinião, quais dessas dificuldades precisam ser resolvidas primeiro? Por quê?**
-
-**10. O que poderia melhorar para facilitar o dia a dia dos estudantes?**
-
-## BLOCO E — Onde encontramos as informações?
-
-**11. Quais sites, sistemas, documentos ou canais são utilizados atualmente para divulgar informações aos estudantes?**
-
-**12. Quais desses canais ou documentos nossa equipe deveria consultar para conhecer melhor o funcionamento da universidade?**
-
-## BLOCO F — Ferramentas que já existem
-
-**13. A universidade já possui algum sistema ou aplicativo para os estudantes consultarem informações acadêmicas? Como ele funciona?**
-
-**14. O que funciona bem nos meios de comunicação atuais e o que poderia melhorar?**
-
-## BLOCO G — Quem pode ajudar?
-
-**15. Existe algum setor ou funcionário que poderia nos ajudar a conhecer melhor os serviços e sistemas da universidade?**
-
-## BLOCO H — Limitações e cuidados
-
-**16. Existe alguma dificuldade ou limitação que precisamos considerar ao propor um aplicativo para os estudantes?**
-
-*Complemento:* Por exemplo, falta de internet, limitações de sistemas ou regras da instituição?
-
-**17. Quais cuidados devemos ter para proteger as informações dos estudantes e facilitar o uso do aplicativo por pessoas com deficiência?**
-
-## ENCERRAMENTO
-
-**18. Existe alguma outra dificuldade ou sugestão sobre a vida acadêmica dos estudantes que ainda não perguntamos e que você gostaria de compartilhar?**
-
-## 9. Síntese das Informações
+## 1.3 Síntese do briefing
 
 ### Demanda inicial
-[PREENCHER COM BASE NA FALA DO PARTICIPANTE.]
 
+O representante relatou que comunicados importantes podem passar despercebidos em grupos de mensagens. Foram citados exemplos de colação de grau, solicitações, matrícula, turma extra, aproveitamento de estudos e atividades complementares. O problema inicial, portanto, é a dificuldade de fazer a informação acadêmica chegar ao estudante de maneira clara, confiável e no momento adequado.
 
-### Problemas apontados
-[PREENCHER.]
+### Para quem
 
-### Prioridades apontadas
-[PREENCHER.]
+Estudantes de diferentes períodos, com destaque para ingressantes/calouros; egressos que poderiam continuar recebendo informações de oportunidades; coordenações e setores que divulgam ou esclarecem comunicados.
 
-### Fontes e padrões existentes
-[PREENCHER E IDENTIFICAR DOCUMENTOS/CANAIS.]
+### Problemas percebidos
 
-### Contato técnico indicado
-[PREENCHER OU REGISTRAR “NÃO INDICADO”.]
+- Mensagens importantes se perdem entre conversas e conteúdos não acadêmicos.
+- Links e páginas institucionais podem apresentar falhas ou indisponibilidade, segundo o relato.
+- Estudantes novos têm dificuldade para entender os sistemas e procedimentos.
+- A informação pode ficar fragmentada entre site, grupos, Instagram, e-mail e eCampus.
+- Coordenações acabam atuando como intermediárias para esclarecer assuntos que poderiam ser respondidos pelo setor responsável.
+- A conectividade e a realidade de estudantes do interior precisam ser consideradas.
 
-### Restrições
-[PREENCHER.]
+### Prioridades identificadas pelo representante
 
-### Questões que permanecem abertas
-[PREENCHER.]
+1. Melhorar a centralização e a clareza dos comunicados e prazos.
+2. Tornar orientações de serviços e editais mais fáceis de localizar, indicando o setor responsável.
+3. Dar visibilidade a bolsas, pesquisa, extensão e oportunidades.
+4. Considerar acolhimento, apoio a ingressantes e comunicação com egressos.
 
-## . Evidências
-- Registro da realização da reunião, preservando a identidade.
-- Consentimentos, quando aplicável, guardados com acesso restrito.
+### Fontes e sistemas mencionados
 
-## 5. Registro da entrevista
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="img/Registro da entrevista.jpeg" alt="Figura 1" width="90%"><br>
-      <strong>Figura 1 </strong>
-    </td>
-    <td align="center" width="50%">
-      <img src="img/registro da entrevista 2.jpeg" alt="Figura 2" width="90%"><br>
-      <strong>Figura 2 </strong>
-    </td>
-  </tr>
-</table>
+Página geral da UFAM, SEI, e-mail institucional, grupos de avisos/WhatsApp, Instagram, calendário acadêmico e canais das coordenações. O representante citou ainda a coordenação administrativa como fonte importante para assuntos de editais e auxílios.
+
+### Padrão prévio
+
+Já existem diversos canais digitais e presenciais. O projeto não assume que devem ser substituídos; propõe uma camada de organização e encaminhamento, condicionada à autorização e validação das fontes.
+
+### Contato técnico / operacional
+
+A coordenação administrativa foi mencionada como setor que detém informações de editais e auxílios. Não foi fornecido nome, telefone ou contato técnico individual.
+
+### Restrições e cuidados
+
+- Instabilidade de internet e de alguns sistemas/páginas.
+- Necessidade de informação acessível e compreensível para ingressantes.
+- Segurança e privacidade dos dados dos estudantes.
+- Orçamento e disponibilidade institucional não foram detalhados; qualquer integração precisa de validação técnica.
+- O aplicativo não deve apresentar como oficial uma informação sem fonte confirmada.
+
+## 1.4 Requisitos preliminares derivados (a validar)
+
+| ID | Requisito preliminar | Origem | Prioridade inicial |
+|---|---|---|---|
+| RQ-01 | Exibir comunicados por categoria, data e curso/área quando disponível. | R-01; estudantes | Alta |
+| RQ-02 | Mostrar setor/fonte, data de publicação e validade em cada comunicado. | R-01; egressa | Alta |
+| RQ-03 | Oferecer calendário e lembretes configuráveis. | R-01; estudantes | Alta |
+| RQ-04 | Organizar oportunidades de pesquisa, extensão, bolsas e monitoria. | R-01; estudantes/egressa | Alta |
+| RQ-05 | Disponibilizar guias de serviços acadêmicos e canal responsável. | R-01; estudantes | Alta |
+| RQ-06 | Usar layout legível, contraste e rótulos que não dependam apenas de cores. | Entrevista U-03 | Alta |
+| RQ-07 | Avaliar leitura de conteúdos essenciais com conexão instável. | R-01; U-01 a U-03 | Média/alta |
+| RQ-08 | Considerar uma área de acolhimento/classificados e oportunidades para egressos como expansão futura. | R-01 | Média/futura |
+
+## 1.5 Questões em aberto
+
+- Quais unidades/setores assumiriam a curadoria de cada categoria?
+- Quais comunicados podem ser replicados e quais devem ser apenas apontados por link?
+- Como validar publicação, alteração e expiração de um prazo?
+- Há autorização e meios técnicos para integração com eCampus, SEI ou sistemas institucionais?
+- Quais dados pessoais seriam estritamente necessários?
+
+## 1.6 Evidência e anonimização
+
+A transcrição fornecida no DOCX é a evidência documental utilizada. Nenhuma fotografia, gravação original ou termo de consentimento foi anexado ao material recebido. Não foram criados registros visuais fictícios. O código R-01 substitui o nome do participante nesta documentação.
