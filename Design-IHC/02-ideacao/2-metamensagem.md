@@ -18,16 +18,3 @@ Você pode começar pelos destaques, procurar por assunto, abrir um comunicado e
 
 **Esta é a minha interpretação sobre quem você é, o que quer ou precisa fazer, de que formas pode preferir fazê-lo e por quê. Este é o sistema que projetei para apoiar seus objetivos, respeitando a origem institucional das informações e os limites da solução.**
 
-## Decisões de comunicabilidade
-
-| Signo na interface | Mensagem pretendida | Risco de interpretação | Decisão de design |
-|---|---|---|---|
-| Fonte / setor responsável | “Esta informação tem uma origem identificável.” | O usuário pode interpretar um conteúdo sem fonte como oficial. | Não exibir selo de oficial sem validação; usar “fonte pendente” quando necessário. |
-| Data de atualização | “Você sabe quando isto foi revisado.” | Data de publicação confundida com prazo. | Exibir publicação, atualização e prazo em campos separados. |
-| Estado do comunicado | “Está ativo, encerrado ou atualizado.” | Confundir um aviso antigo com instrução atual. | Rótulo textual e histórico de atualização. |
-| Lembrete | “Você escolhe como acompanhar a data.” | Entender o lembrete como confirmação de inscrição. | Texto de apoio: lembrete não realiza a operação acadêmica. |
-| Link indisponível | “O acesso falhou; seu pedido não foi concluído.” | Supor que a ação externa foi enviada. | Mensagem de erro recuperável e opção de tentar novamente. |
-
-## Limites da promessa
-
-A proposta não substitui o eCampus, o SEI, os editais nem o atendimento institucional. Ela depende de fontes autorizadas e atualizadas. Integrações, notificações push, funcionamento offline, autenticação e canal de contato exigem validação técnica e institucional antes de qualquer implantação.
