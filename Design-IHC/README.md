@@ -5,8 +5,6 @@
 
 **Trabalho Prático 2 — Design de IHC · Interação Humano-Computador · ICET/UFAM**
 
-![Visão geral do projeto](imagens/capa-readme.svg)
-
 **Problema investigado:** informações acadêmicas dispersas, prazos que se perdem, dúvidas sobre serviços e dificuldade para descobrir oportunidades.
 
 </div>
