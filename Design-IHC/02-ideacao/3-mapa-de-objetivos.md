@@ -1,7 +1,8 @@
 # [3-mapa-de-objetivos.md](https://github.com/user-attachments/files/36069104/3-mapa-de-objetivos.md)
 
 Cada quadro reúne um **objetivo final** e os objetivos que o instrumentam diretamente. Neste momento o mapa mostra apenas objetivos; as operações e os planos de cada tarefa
-![Mapa visual de objetivos](imagens/mapa-de-objetivos.svg)
+![Mapa visual de objetivos](<img width="1900" height="2396" alt="mapa-de-objetivos" src="https://github.com/user-attachments/assets/d433ac59-0e5a-4e9c-9601-bfdc54be1bf7" />
+)
 
 ## Papéis
 
