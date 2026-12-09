@@ -2,7 +2,7 @@
 
 A matriz foi construída depois da leitura do briefing e das quatro entrevistas com usuários. **Certezas** são afirmações sustentadas pelos materiais; **suposições** são hipóteses de solução; **dúvidas** exigem investigação. A separação evita tratar ideias de design como resultados de pesquisa.
 
-![Matriz CSD visual](imagens/matriz-csd.svg)
+![Matriz CSD visual](imagens/matriz-csd.png)
 
 ## C — Certezas sustentadas pelas respostas
 
