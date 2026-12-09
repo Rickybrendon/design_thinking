@@ -2,7 +2,8 @@
 
 O Mapa de Objetivos representa **o que cada persona deseja alcançar** ao utilizar ou participar do ecossistema informacional proposto pelo Conecta UFAM. Ele não descreve cliques, telas, operações ou sequência de passos. A decomposição operacional é apresentada nos HTAs.
 
-![Mapa de objetivos completo do Conecta UFAM](imagens/mapa-de-objetivos.png)
+![Mapa de objetivos completo do Conecta UFAM](<img width="1900" height="2396" alt="mapa-de-objetivos" src="https://github.com/user-attachments/assets/cef1f8f0-e2c1-4696-bc7c-f097de53ca1a" />
+)
 
 [Ver versão vetorial SVG](imagens/mapa-de-objetivos.svg) · [Ver exemplo ampliado de leitura](imagens/mapa-exemplo-leitura.svg)
 
