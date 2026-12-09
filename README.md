@@ -61,10 +61,11 @@ Transformação dos achados em perfis de usuários, mensagem de design, objetivo
 
 | Persona | Perfil representado | Cartão PATHY |
 |---|---|---|
-| **Caio** | Estudante de Engenharia de Produção, 20 anos (U-01). | [Ver cartão](02-ideacao/imagens/persona-1-card.png) |
-| **Lara** | Estudante de Farmácia, 26 anos (U-02). | [Ver cartão](02-ideacao/imagens/persona-2-card.png) |
-| **Júlia** | Estudante de Farmácia, 19 anos; necessidade de acessibilidade visual registrada na entrevista (U-03). | [Ver cartão](02-ideacao/imagens/persona-3-card.png) |
-| **Marina** | Egressa de Matemática e Física, 25 anos (U-04). | [Ver cartão](02-ideacao/imagens/persona-4-card.png) |
+| **Rainer** | Coordenador de curso e Professor da universidade UFAM, 40 anos (CO-01). | [Ver cartão](02-ideacao/imagens/persona-4-card.png) |
+| **Bruno** | Estudante de Engenharia de Produção, 20 anos (U-01). | [Ver cartão](02-ideacao/imagens/persona-1-card.png) |
+| **Milena** | Estudante de Farmácia, 26 anos (U-02). | [Ver cartão](02-ideacao/imagens/persona-2-card.png) |
+| **Stephany** | Estudante de Farmácia, 19 anos; necessidade de acessibilidade visual registrada na entrevista (U-03). | [Ver cartão](02-ideacao/imagens/persona-3-card.png) |
+| **Nayra** | Egressa de Matemática e Física, 25 anos (U-04). | [Ver cartão](02-ideacao/imagens/persona-4-card.png) |
 
 > Os nomes das personas são fictícios e as ilustrações são genéricas. Os perfis foram construídos com base nos relatos; características que não foram perguntadas ou registradas estão identificadas como “não investigadas”, sem completar lacunas por suposição.
 
