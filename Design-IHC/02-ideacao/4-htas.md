@@ -94,10 +94,16 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 
 **Decisões e exceções.** Guias devem mostrar a data de revisão. Quando não houver conteúdo validado, informar que a orientação está pendente e encaminhar para o setor apropriado, sem inventar procedimentos.
 
-## HTA 05 — Pedir orientação ao setor
 
+# HTA 05 — Pedir orientação ao setor
+
+**Objetivo e HTA 05 lado a lado**
+
+[🔍 Clique aqui para ampliar o fluxograma](./imagens/hta5.drawio.png)
 
 [![HTA 05 — Pedir orientação ao setor](./imagens/hta5.drawio.png)](./imagens/hta5.drawio.png)
+
+
 
 
 **Propósito.** Reduzir a dependência de números de contato desatualizados ou de a coordenação servir como intermediária. A pessoa precisa identificar quem responde pelo assunto e qual canal está vigente.
