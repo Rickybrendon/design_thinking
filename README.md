@@ -51,7 +51,7 @@ Transformação dos achados em perfis de usuários, mensagem de design, objetivo
 
 | Artefato | O que apresenta | Acesso |
 |---|---|---|
-| Personas PATHY | Quatro personas compostas, uma por entrevista de usuário; inclui perfil com necessidade de acessibilidade visual registrada. | [Abrir as quatro personas](02-ideacao/1-personas.md) |
+| Personas PATHY | Quatro personas compostas, uma por entrevista de usuário; inclui perfil com necessidade de acessibilidade visual registrada. | [Abrir as quatro personas](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/1-personas.md) |  
 | Metamensagem | Mensagem implícita que a interface comunica ao usuário, seguindo a Engenharia Semiótica. | [Abrir metamensagem](02-ideacao/2-metamensagem.md) · [Ver diagrama](02-ideacao/imagens/metamensagem.svg) |
 | Mapa de objetivos | Objetivos das personas e papéis que os compartilham, sem detalhar operações. | [Abrir mapa](02-ideacao/3-mapa-de-objetivos.md) · [Ver mapa](02-ideacao/imagens/mapa-de-objetivos.svg) |
 | HTAs | Cinco análises hierárquicas, cada uma associada a um objetivo e acompanhada de subtarefas e planos. | [Abrir HTAs detalhados](02-ideacao/4-htas.md) · [Abrir PDF](HTAs-Conecta-UFAM.pdf) |
