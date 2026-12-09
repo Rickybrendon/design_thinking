@@ -61,7 +61,7 @@ Transformação dos achados em perfis de usuários, mensagem de design, objetivo
 
 | Persona | Perfil representado | Cartão PATHY |
 |---|---|---|
-| **Rainer** | Coordenador de curso e Professor da universidade UFAM, 40 anos (CO-01). | [Ver cartão](<img width="1800" height="2700" alt="Rainer" src="https://github.com/user-attachments/assets/9083d9f6-64a6-4982-af4c-82b6454e1c96" />
+| **Rainer** | Coordenador de curso e Professor da universidade UFAM, 40 anos (CO-01). | [Ver cartão](<img <img width="1800" height="2700" alt="Rainer" src="https://github.com/user-attachments/assets/3247175d-7972-4e0e-b788-f6793e777192" /> />
 ) |
 | **Bruno** | Estudante de Engenharia de Produção, 20 anos (U-01). | [Ver cartão](<img width="1800" height="2400" alt="Bruno" src="https://github.com/user-attachments/assets/ab56ffd5-e158-4738-bc67-34796ae7389a" />
 ) |
@@ -115,41 +115,27 @@ A pesquisa é exploratória: os números abaixo descrevem apenas os relatos das 
 
 ```text
 Design-IHC/
-├── README.md
-├── imagens/
-│   ├── capa-readme.svg
-│   └── README-preview.png
-├── HTAs-Conecta-UFAM.pdf
 ├── 01-imersao/
+│     └── imagens/
 │   ├── 1-briefing.md
 │   ├── 2-matriz-csd.md
 │   ├── 3-pesquisa-com-usuario.md
 │   └── imagens/
-│       ├── matriz-csd.svg
-│       └── grafico-achados.svg
+│       
+│       
 ├── 02-ideacao/
+    imagens/
 │   ├── 1-personas.md
 │   ├── 2-metamensagem.md
 │   ├── 3-mapa-de-objetivos.md
 │   ├── 4-htas.md
 │   ├── 5-molic.md
-│   └── imagens/
-│       ├── persona-1-card.png ... persona-4-card.png
-│       ├── metamensagem.svg
-│       ├── mapa-de-objetivos.svg
-│       ├── hta-01-par.svg ... hta-05-par.svg
-│       └── molic-diagrama.svg
+│   
+│    
 └── 03-prototipacao/
+     imagens/
     ├── 1-sketches.md
-    ├── prototipo-conecta-ufam.html
-    └── imagens/
-        ├── sketch-home-a.svg
-        ├── sketch-home-b.svg
-        ├── sketch-agenda.svg
-        ├── sketch-oportunidades.svg
-        ├── sketch-servicos.svg
-        ├── sketch-detalhe.svg
-        └── tela-conecta-ufam.svg
+        
 ```
 
 Cada etapa possui uma pasta `imagens/` para manter os diagramas, gráficos, cartões e telas separados da documentação em Markdown.
