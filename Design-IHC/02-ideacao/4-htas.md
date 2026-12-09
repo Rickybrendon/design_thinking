@@ -97,7 +97,7 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 ## HTA 05 — Pedir orientação ao setor
 
 
-<a href="./hta5.drawio.png">
+<a href=".imagens/hta5.drawio.png">
   <img src="./hta5.drawio.png"
        alt="HTA 05 — Pedir orientação ao setor"
        width="100%">
