@@ -70,11 +70,11 @@ Transformação dos achados em perfis de usuários, mensagem de design, objetivo
 
 #### Acesso direto aos cinco HTAs
 
-1. [HTA 01 — Consultar comunicado oficial](02-ideacao/imagens/hta-01-par.svg)
-2. [HTA 02 — Acompanhar prazos e lembretes](02-ideacao/imagens/hta-02-par.svg)
-3. [HTA 03 — Encontrar projetos, bolsas e oportunidades](02-ideacao/imagens/hta-03-par.svg)
-4. [HTA 04 — Consultar serviços e procedimentos acadêmicos](02-ideacao/imagens/hta-04-par.svg)
-5. [HTA 05 — Solicitar orientação acadêmica](02-ideacao/imagens/hta-05-par.svg)
+1. [HTA 01 — Consultar comunicado oficial](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/imagens/hta-01-par.png)
+2. [HTA 02 — Acompanhar prazos e lembretes](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/imagens/hta-02-par.png)
+3. [HTA 03 — Encontrar projetos, bolsas e oportunidades](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/imagens/hta-03-par.png)
+4. [HTA 04 — Consultar serviços e procedimentos acadêmicos](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/imagens/hta-04-par.png)
+5. [HTA 05 — Solicitar orientação acadêmica](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/imagens/hta-05-par.png)
 
 ### 03 — Prototipação
 
