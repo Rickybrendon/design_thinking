@@ -97,12 +97,7 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 ## HTA 05 — Pedir orientação ao setor
 
 
-<a href=".imagens/hta5.drawio.png">
-  <img src=".imagens/hta5.drawio.png"
-       alt="HTA 05 — Pedir orientação ao setor"
-       width="100%">
-</a>
-
+[![HTA 05 — Pedir orientação ao setor](./imagens/hta5.drawio.png)](./imagens/hta5.drawio.png)
 
 
 **Propósito.** Reduzir a dependência de números de contato desatualizados ou de a coordenação servir como intermediária. A pessoa precisa identificar quem responde pelo assunto e qual canal está vigente.
