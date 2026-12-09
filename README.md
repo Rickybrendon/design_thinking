@@ -82,7 +82,7 @@ Esboços de baixa fidelidade para representar telas reais do sistema. Foram prod
 
 | Artefato | O que apresenta | Acesso |
 |---|---|---|
-| Sketches | Tela inicial A, tela inicial B, agenda, oportunidades, serviços e detalhe de comunicado. | [Abrir documentação dos sketches](03-prototipacao/1-sketches.md) |
+| Sketches | Tela inicial A, tela inicial B, agenda, oportunidades, serviços e detalhe de comunicado. | [Abrir documentação dos sketches](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/03-prototipacao/1-sketches.md) |
 | Protótipo demonstrativo | Versão local navegável para explorar a organização proposta. | [Abrir protótipo HTML](03-prototipacao/prototipo-conecta-ufam.html) |
 | Tela conceitual | Visão geral da interface proposta. | [Ver imagem](03-prototipacao/imagens/tela-conecta-ufam.png) |
 
