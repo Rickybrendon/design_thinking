@@ -29,7 +29,8 @@ A navegação proposta privilegia quatro entradas constantes: **Avisos**, **Agen
 
 Foram analisadas **quatro entrevistas com usuários** (três estudantes em curso e uma pessoa egressa) e **uma entrevista com representante institucional**. O levantamento é exploratório e não pretende representar estatisticamente toda a comunidade acadêmica.
 
-![Gráfico de achados](01-imersao/imagens/grafico-achados.svg)
+<img width="1200" height="650" alt="grafico-achados" src="https://github.com/user-attachments/assets/0dfcab9d-7bbd-4676-9931-50ec5bb2745f" />
+
 
 | Sinal observado | Evidência resumida | Implicação de design |
 |---|---|---|
