@@ -50,17 +50,6 @@ O enunciado solicita cinco esboços de telas reais, de baixa fidelidade e sem in
 
 **Usabilidade:** organiza temas por intenção. **Comunicabilidade:** cada item deve apresentar resumo, requisitos, data de revisão e setor. **UX:** reduz receio de fazer perguntas e deixa claro como pedir ajuda.
 
-## Protótipo navegável adicional
-
-[Abrir protótipo HTML](prototipo-conecta-ufam.html) no navegador. É uma demonstração adicional de busca, filtro, detalhes e estado local de lembrete. O conteúdo é totalmente demonstrativo; nenhum aviso real é enviado e nenhum serviço externo é acessado. Esse protótipo não substitui os sketches de baixa fidelidade pedidos no enunciado.
-
-## Critérios transversais considerados
-
-- Hierarquia visual, títulos objetivos, agrupamento por tema e consistência da navegação.
-- Contraste, escala de texto, rótulos em ícones, foco visível e estados que não dependem apenas da cor.
-- Fonte, data, atualização, validade e setor responsável em conteúdos acadêmicos.
-- Respostas de erro compreensíveis e recuperação quando um link não está disponível.
-- Conteúdo leve e indicação de última sincronização para futuras validações em conexão limitada.
 
 ## Decisões pendentes de avaliação
 
