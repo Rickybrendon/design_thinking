@@ -10,9 +10,10 @@ O enunciado solicita cinco esboços de telas reais, de baixa fidelidade e sem in
 
 **Usabilidade:** reduz a quantidade de escolhas e destaca tarefas frequentes. **Comunicabilidade:** a fonte e a atualização aparecem nos cartões. **UX:** sensação de orientação e previsibilidade.
 
-## Tela 1B — Home com feed cronológico (alternativa)
+## Tela 1B — (alternativa)
 
-![Sketch 1B](imagens/sketch-home-b.png)
+<img width="1200" height="1600" alt="WhatsApp Image 2026-12-09 at 11 05 58" src="https://github.com/user-attachments/assets/b38d5532-976f-4674-bee0-a9038d96272c" />
+
 
 **Ideia:** manter o mesmo conjunto de cartões, mas priorizar a ordem temporal.
 
