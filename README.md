@@ -55,7 +55,7 @@ Transformação dos achados em perfis de usuários, mensagem de design, objetivo
 | Metamensagem | Mensagem implícita que a interface comunica ao usuário, seguindo a Engenharia Semiótica. | [Abrir metamensagem](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/2-metamensagem.md) |
 | Mapa de objetivos | Objetivos das personas e papéis que os compartilham, sem detalhar operações. | [Abrir mapa](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/3-mapa-de-objetivos.md) 
 | HTAs | Cinco análises hierárquicas, cada uma associada a um objetivo e acompanhada de subtarefas e planos. | [Abrir HTAs detalhados](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/4-htas.md) · [Abrir PDF](HTAs-Conecta-UFAM.pdf) |
-| MoLIC | Modelo da interação como conversa, com caminhos e pontos de decisão. | [Abrir MoLIC](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/5-molic.md) · [Ver diagrama](02-ideacao/imagens/molic-diagrama.svg) |
+| MoLIC | Modelo da interação como conversa, com caminhos e pontos de decisão. | [Abrir MoLIC](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/5-molic.md) · [Ver diagrama](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/02-ideacao/imagens/molic-diagrama.svg) |
 
 #### Acesso visual às quatro personas
 
