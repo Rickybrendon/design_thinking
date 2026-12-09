@@ -1,0 +1,10 @@
+PACOTE PARA O GITHUB — PORTAL UNIVERSITÁRIO
+
+1. Descompacte o ZIP.
+2. Copie a pasta 02-ideacao para dentro do Design-IHC do seu repositório (mesclando com os arquivos já existentes; não apague personas/metamensagem/mapa de objetivos).
+3. Os arquivos principais são 02-ideacao/4-htas.md e 02-ideacao/5-molic.md.
+4. Os diagramas Draw.io ficam em 02-ideacao/diagramas/.
+5. Atualize o README principal com os links para esses quatro arquivos.
+6. Revise a seção “Premissas a validar” nos dois documentos antes da entrega.
+
+Este pacote não altera nem substitui os arquivos de Imersão, Personas, Metamensagem ou Sketches do grupo.
