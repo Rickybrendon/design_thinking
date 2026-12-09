@@ -52,7 +52,7 @@ Foram analisadas **quatro entrevistas com usuários** (três estudantes em curso
 
 - **[Abrir os cinco HTAs detalhados](02-ideacao/4-htas.md)**
 - [HTA 01 — Consultar comunicado](02-ideacao/imagens/hta-01-par.svg) · [HTA 02 — Lembretes](02-ideacao/imagens/hta-02-par.svg) · [HTA 03 — Oportunidades](02-ideacao/imagens/hta-03-par.svg) · [HTA 04 — Serviços](02-ideacao/imagens/hta-04-par.svg) · [HTA 05 — Contato](02-ideacao/imagens/hta-05-par.svg)
-- [Versão consolidada em PDF](../HTAs-Conecta-UFAM.pdf) *(arquivo entregue junto ao pacote)*
+
 
 ## Método e rastreabilidade
 
