@@ -121,7 +121,7 @@ O representante reforçou o risco de comunicados perdidos em grupos, problemas d
 
 ## Gráfico e leitura dos temas
 
-![Frequência de temas nos usuários](Design-IHC/01-imersao/imagens/grafico.png)
+![Frequência de temas nos usuários](imagens/grafico.png)
 
 A contagem é um instrumento de síntese do conjunto pequeno de entrevistas. “Dificuldade com projetos/oportunidades” reúne relatos sobre acesso, divulgação ou falta de conhecimento; “sobrecarga/fragmentação” reúne menções explícitas à poluição do site/grupos ou excesso de mensagens.
 
