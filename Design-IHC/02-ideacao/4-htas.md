@@ -101,7 +101,7 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 
 [🔍 Clique aqui para ampliar o fluxograma](./imagens/hta5.drawio.png)
 
-[![HTA 05 — Pedir orientação ao setor](./imagens/hta5.drawio.png)](./imagens/hta5.drawio.png)
+[![HTA 05 — Pedir orientação ao setor](./Design-IHC/02-ideacao/imagens/Diagramasemnome-Página-1.drawio(3).svg)](./imagens/hta5.drawio.png)
 
 
 
