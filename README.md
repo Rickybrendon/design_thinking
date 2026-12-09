@@ -61,11 +61,16 @@ Transformação dos achados em perfis de usuários, mensagem de design, objetivo
 
 | Persona | Perfil representado | Cartão PATHY |
 |---|---|---|
-| **Rainer** | Coordenador de curso e Professor da universidade UFAM, 40 anos (CO-01). | [Ver cartão](02-ideacao/imagens/persona-4-card.png) |
-| **Bruno** | Estudante de Engenharia de Produção, 20 anos (U-01). | [Ver cartão](02-ideacao/imagens/persona-1-card.png) |
-| **Milena** | Estudante de Farmácia, 26 anos (U-02). | [Ver cartão](02-ideacao/imagens/persona-2-card.png) |
-| **Stephany** | Estudante de Farmácia, 19 anos; necessidade de acessibilidade visual registrada na entrevista (U-03). | [Ver cartão](02-ideacao/imagens/persona-3-card.png) |
-| **Nayra** | Egressa de Matemática e Física, 25 anos (U-04). | [Ver cartão](02-ideacao/imagens/persona-4-card.png) |
+| **Rainer** | Coordenador de curso e Professor da universidade UFAM, 40 anos (CO-01). | [Ver cartão](<img width="1800" height="2700" alt="Rainer" src="https://github.com/user-attachments/assets/9083d9f6-64a6-4982-af4c-82b6454e1c96" />
+) |
+| **Bruno** | Estudante de Engenharia de Produção, 20 anos (U-01). | [Ver cartão](<img width="1800" height="2400" alt="Bruno" src="https://github.com/user-attachments/assets/ab56ffd5-e158-4738-bc67-34796ae7389a" />
+) |
+| **Milena** | Estudante de Farmácia, 26 anos (U-02). | [Ver cartão](<img width="1800" height="2400" alt="Milena" src="https://github.com/user-attachments/assets/3f32fc23-cced-4689-95aa-89eeb470ea64" />
+) |
+| **Stephany** | Estudante de Farmácia, 19 anos; necessidade de acessibilidade visual registrada na entrevista (U-03). | [Ver cartão](<img width="1800" height="2400" alt="Stephany" src="https://github.com/user-attachments/assets/227a165d-23a4-4956-b2ae-1ac4626dbd11" />
+) |
+| **Nayra** | Egressa de Matemática e Física, 25 anos (U-04). | [Ver cartão](<img width="1800" height="2400" alt="Nayra" src="https://github.com/user-attachments/assets/9d8c7152-9c4e-4b38-a4d9-298faf684930" />
+) |
 
 > Os nomes das personas são fictícios e as ilustrações são genéricas. Os perfis foram construídos com base nos relatos; características que não foram perguntadas ou registradas estão identificadas como “não investigadas”, sem completar lacunas por suposição.
 
