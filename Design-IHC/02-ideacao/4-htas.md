@@ -98,10 +98,7 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 # HTA 05 — Pedir orientação ao setor
 
 **Objetivo e HTA 05 lado a lado**
-
-[🔍 Clique aqui para ampliar o fluxograma](./imagens/hta5.drawio.png)
-
-[![HTA 05 — Pedir orientação ao setor](./Design-IHC/02-ideacao/imagens/Diagramasemnome-Página-1.drawio(3).svg)](./imagens/hta5.drawio.png)
+[![Diagrama HTA](./imagens/Diagrama%20sem%20nome-P%C3%A1gina-1.drawio%20(3).svg)](./imagens/Diagrama%20sem%20nome-P%C3%A1gina-1.drawio%20(3).svg)
 
 
 
