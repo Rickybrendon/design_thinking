@@ -100,7 +100,8 @@ A pesquisa é exploratória: os números abaixo descrevem apenas os relatos das 
 | Procedimentos pouco claros | Entrevistas citaram matrícula, ACC, créditos, aproveitamento de estudos e documentos. | Produzir guias passo a passo e indicar o setor responsável. |
 | Acessibilidade visual | Uma entrevista registrou necessidade de acessibilidade visual. | Considerar contraste, ampliação de texto, rótulos e não depender apenas de cores; validar com a usuária. |
 
-![Gráfico de achados](01-imersao/imagens/grafico-achados.svg)
+
+<img width="1200" height="650" alt="grafico-achados" src="https://github.com/user-attachments/assets/04a3e407-d2b8-41e5-b354-6f20b3f26350" />
 
 ---
 
