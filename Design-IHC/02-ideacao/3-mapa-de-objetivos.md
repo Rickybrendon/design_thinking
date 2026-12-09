@@ -5,7 +5,7 @@ O Mapa de Objetivos representa **o que cada persona deseja alcançar** ao utiliz
 ![Mapa de objetivos completo do Conecta UFAM](<img width="1900" height="2396" alt="mapa-de-objetivos" src="https://github.com/user-attachments/assets/cef1f8f0-e2c1-4696-bc7c-f097de53ca1a" />
 )
 
-[Ver versão vetorial SVG](imagens/mapa-de-objetivos.svg) · [Ver exemplo ampliado de leitura](imagens/mapa-exemplo-leitura.svg)
+[Ver versão vetorial SVG](imagens/mapa-de-objetivos.svg) 
 
 ## 1. As cinco personas e os quatro papéis do mapa
 
