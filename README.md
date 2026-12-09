@@ -27,7 +27,7 @@ A proposta organiza quatro áreas principais:
 - **Oportunidades:** divulgação organizada de projetos, bolsas, pesquisa, extensão, estágios e oportunidades para egressos.
 - **Serviços:** orientações em linguagem simples, passos, documentos e indicação do setor responsável.
 
-> **Escopo:** Conecta UFAM é um conceito desenvolvido para fins acadêmicos. Não é um aplicativo oficial da UFAM e não possui integração com eCampus, SEI ou bases institucionais. Conteúdos exibidos nos protótipos são demonstrativos; datas, editais, contatos e regras devem ser confirmados em fontes oficiais.
+**Escopo:** Conecta UFAM é um conceito desenvolvido para fins acadêmicos. Não é um aplicativo oficial da UFAM e não possui integração com eCampus, SEI ou bases institucionais. Conteúdos exibidos nos protótipos são demonstrativos; datas, editais, contatos e regras devem ser confirmados em fontes oficiais.
 
 <img width="1600" height="900" alt="tela-conecta-ufam" src="https://github.com/user-attachments/assets/498ef1de-66d5-4dec-8665-3e881226df75" />
 
