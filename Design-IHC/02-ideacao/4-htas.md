@@ -1,4 +1,4 @@
-# 4. HTAs — Hierarchical Task Analysis
+# HTAs — Hierarchical Task Analysis
 
 O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa. Os pares visuais abaixo colocam **o objetivo à esquerda** e **a decomposição da tarefa à direita**, como solicitado. Cada plano define uma sequência principal e alternativas de recuperação.
 
@@ -127,3 +127,4 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 ## Nota de método
 
 Os HTAs modelam tarefas pretendidas para o sistema proposto. Não significam que a plataforma exista ou que os fluxos tenham sido testados. As etapas dependentes de fontes, notificações, integração e canais institucionais continuam condicionadas à validação.
+[hta-01-consultar-comunicado.drawio.pdf](https://github.com/user-attachments/files/36076328/hta-01-consultar-comunicado.drawio.pdf)
