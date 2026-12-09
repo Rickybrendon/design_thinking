@@ -34,7 +34,7 @@ O projeto considera **cinco personas**: quatro perfis de usuários entrevistados
 
 Leia cada grupo da esquerda para a direita: primeiro identifique os códigos dos papéis; depois leia os objetivos instrumentais; por fim, observe a seta que aponta para o objetivo final correspondente. Quando dois ou mais códigos aparecem juntos, o objetivo é compartilhado por esses papéis. Quando aparece apenas um código, o objetivo está associado àquele papel.
 
-![Exemplo ampliado de como ler o mapa](imagens/mapa-exemplo-leitura.png)
+![Exemplo ampliado de como ler o mapa](imagens/mapa-de-objetivos.svg)
 
 ## Exemplo detalhado de leitura do mapa
 
