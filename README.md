@@ -41,7 +41,7 @@ Compreensão da demanda, do contexto de comunicação acadêmica e das dificulda
 
 | Artefato | O que apresenta | Acesso |
 |---|---|---|
-| Briefing com representante | Demanda, público afetado, prioridades, fontes, restrições, pontos a investigar e quatro registros fotográficos das entrevistas. | [Abrir briefing](01-imersao/1-briefing.md) |
+| Briefing com representante | Demanda, público afetado, prioridades, fontes, restrições, pontos a investigar e quatro registros fotográficos das entrevistas. | [Abrir briefing]([01-imersao/1-briefing.md](https://github.com/Rickybrendon/design_thinking/blob/main/Design-IHC/01-imersao/1-briefing.md)) |
 | Matriz CSD | Certezas, suposições e dúvidas que orientam a pesquisa e a ideação. | [Abrir Matriz CSD](01-imersao/2-matriz-csd.md) · [Ver matriz](01-imersao/imagens/matriz-csd.svg) |
 | Pesquisa com usuários | Roteiro, síntese das quatro entrevistas, achados e limitações da pesquisa. | [Abrir pesquisa](01-imersao/3-pesquisa-com-usuario.md) · [Ver gráfico](01-imersao/imagens/grafico-achados.svg) |
 
