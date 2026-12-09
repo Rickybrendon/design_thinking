@@ -18,6 +18,9 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 
 ![Objetivo e HTA 01 lado a lado](imagens/hta-01-par.svg)
 
+<img width="1600" height="327" alt="1" src="https://github.com/user-attachments/assets/12fa5248-a74d-42aa-8f8c-73076bab728d" />
+
+
 **Propósito.** Ajudar a pessoa a localizar um comunicado e avaliar se ele é aplicável e atual. O detalhe deve expor fonte, data e validade, pois os relatos descrevem mensagens perdidas e links que podem falhar.
 
 **Decomposição.**
@@ -37,6 +40,9 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 ## HTA 02 — Organizar prazo e lembrete
 
 ![Objetivo e HTA 02 lado a lado](imagens/hta-02-par.svg)
+
+<img width="1600" height="370" alt="2" src="https://github.com/user-attachments/assets/a3d5e635-a30f-4cf5-b9aa-a8795cdd6cab" />
+
 
 **Propósito.** Permitir que o estudante acompanhe datas acadêmicas sem depender apenas de mensagens repetidas no WhatsApp.
 
@@ -58,6 +64,9 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 
 ![Objetivo e HTA 03 lado a lado](imagens/hta-03-par.svg)
 
+<img width="1600" height="311" alt="3" src="https://github.com/user-attachments/assets/0a0aded5-98a7-4d21-a3e3-cb0d0c2768c8" />
+
+
 **Propósito.** Tornar mais fácil descobrir pesquisa, extensão, monitoria, bolsas e oportunidades que, segundo os participantes, podem não chegar a todos. Para egressos, o mesmo catálogo pode receber uma categoria de pós-graduação/oportunidades, após validação.
 
 **Decomposição.**
@@ -77,6 +86,9 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 ## HTA 04 — Entender serviço acadêmico
 
 ![Objetivo e HTA 04 lado a lado](imagens/hta-04-par.svg)
+
+<img width="1600" height="293" alt="4" src="https://github.com/user-attachments/assets/d3ff46b9-923d-47b1-b114-7c15ca3c807a" />
+
 
 **Propósito.** Apoiar estudantes que relataram dúvidas sobre matrícula, ACC, créditos, optativas, aproveitamento de estudos, colação e documentos.
 
@@ -101,6 +113,7 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 ![Diagrama HTA](./imagens/hta5.svg)
 
 
+<img width="1600" height="371" alt="5" src="https://github.com/user-attachments/assets/8c8dc630-960f-4d31-be56-382652cd1c91" />
 
 
 **Propósito.** Reduzir a dependência de números de contato desatualizados ou de a coordenação servir como intermediária. A pessoa precisa identificar quem responde pelo assunto e qual canal está vigente.
