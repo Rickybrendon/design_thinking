@@ -58,7 +58,7 @@ Foram analisadas **quatro entrevistas com usuários** (três estudantes em curso
 
 1. **Imersão:** síntese do briefing com representante e entrevistas semiestruturadas.
 2. **CSD:** separação explícita entre certezas apoiadas por evidências, suposições de projeto e dúvidas em aberto.
-3. **Personas:** três perfis compostos, com nomes fictícios e anonimização dos participantes originais; uma persona representa necessidade de acessibilidade visual relatada na pesquisa.
+3. **Personas:** 4 perfis compostos, com nomes e anonimização dos participantes originais; uma persona representa necessidade de acessibilidade visual relatada na pesquisa.
 4. **Ideação:** metamensagem no formato da Engenharia Semiótica, mapa de objetivos sem planos operacionais, cinco HTAs alinhados e modelo de conversa MoLIC.
 5. **Prototipação:** esboços de baixa fidelidade e alternativa para a tela inicial. O HTML é uma demonstração navegável adicional, não substitui os sketches exigidos.
 
@@ -68,7 +68,7 @@ Cada diretório de etapa possui uma pasta `imagens/` para guardar diagramas, ilu
 
 ## Ferramentas e recursos
 
-- Markdown e GitHub para documentação e navegação;
+- GitHub para documentação e navegação;
 - SVG para gráficos, mapas, diagramas e wireframes;
 - HTML, CSS e JavaScript para o protótipo local demonstrativo;
 - Python para geração e verificação dos artefatos;
@@ -78,13 +78,6 @@ Cada diretório de etapa possui uma pasta `imagens/` para guardar diagramas, ilu
 
 Foram utilizadas ferramentas de IA, especialmente ChatGPT, como apoio à estruturação da documentação, organização das sínteses, elaboração de propostas de personas, mapas, HTAs, MoLIC, wireframes, código HTML e ilustrações. As informações empíricas apresentadas foram derivadas do arquivo **Respostas IHC.docx** fornecido pela equipe; hipóteses e lacunas estão marcadas como tais. A equipe deve revisar o conteúdo, confirmar cada interpretação com as transcrições originais e assumir integralmente a responsabilidade pelo trabalho final. As imagens de personas são ilustrações genéricas de perfis compostos, não retratos dos participantes.
 
-## Pendências de validação antes da entrega
-
-- Confirmar com o grupo os nomes dos seis integrantes e preencher a ata com contribuições reais, datas e evidências. O modelo de ata não foi preenchido com dados inventados.
-- Anexar, se disponíveis e autorizados, registros de realização das entrevistas (por exemplo, comprovantes ou registros anonimizados), sem expor identidade ou dados pessoais.
-- Validar fontes oficiais, responsáveis pela publicação, regras de matrícula/ACC, acessibilidade específica e viabilidade do modo offline.
-- Substituir conteúdo demonstrativo por dados oficiais somente após autorização e validação institucional.
-- Fazer revisão final pelo integrante designado como revisor e testar os links no repositório GitHub.
 
 ## Referências de origem
 
