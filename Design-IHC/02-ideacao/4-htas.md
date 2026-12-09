@@ -98,7 +98,7 @@ O enunciado exige pelo menos cinco HTAs, cada um associado a um objetivo do mapa
 # HTA 05 — Pedir orientação ao setor
 
 **Objetivo e HTA 05 lado a lado**
-[![Diagrama HTA](./imagens/Diagrama%20sem%20nome-P%C3%A1gina-1.drawio%20(3).svg)](./imagens/Diagrama%20sem%20nome-P%C3%A1gina-1.drawio%20(3).svg)
+[🔍 Abrir diagrama HTA com zoom](./visualizador.html)
 
 
 
