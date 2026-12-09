@@ -8,7 +8,7 @@ O Mapa de Objetivos representa **o que cada persona deseja alcançar** ao utiliz
 
 [Ver versão vetorial SVG](imagens/mapa-de-objetivos.svg) 
 
-## 1. As cinco personas e os quatro papéis do mapa
+## As cinco personas e os quatro papéis do mapa
 
 O projeto considera **cinco personas**: quatro perfis de usuários entrevistados e uma persona complementar do representante institucional. Para facilitar a leitura do mapa, os cinco perfis estão agrupados em quatro papéis. Bruno e Milena compartilham o papel “Estudantes”, mas continuam sendo personas distintas.
 
@@ -19,9 +19,7 @@ O projeto considera **cinco personas**: quatro perfis de usuários entrevistados
 | **EA** | Estudante com acessibilidade | **Stephany Teixeira da Silva**, 19 anos, Farmácia (U-03); necessidade visual registrada na entrevista. | Compartilha objetivos dos estudantes e possui objetivos específicos de acessibilidade informacional a validar com a participante. |
 | **EG** | Egressa | **Nayra Santos da Silva**, 25 anos, egressa de Matemática e Física (U-04). | Objetivos de acesso a informações, pós-graduação e oportunidades após a formatura. |
 
-> **Importante:** “ES” agrupa Bruno e Milena por ambos serem estudantes em curso. Isso não significa que tenham as mesmas necessidades individuais. O código “EA” identifica a necessidade de acessibilidade registrada para Stephany; os recursos específicos devem ser confirmados com ela. “CO” é a perspectiva do representante institucional, e não uma quinta entrevista de usuário. Assim, a pesquisa permanece composta por quatro entrevistas com usuários e uma entrevista de briefing com o representante.
-
-## 2. Legenda — como ler o mapa
+## Legenda — como ler o mapa
 
 - **CO — Coordenador:** Rainer. Representa o papel institucional de divulgar informações, reforçar prazos, apoiar o acolhimento e encaminhar dúvidas aos setores competentes.
 - **ES — Estudantes:** Bruno e Milena. Representa objetivos comuns a estudantes que precisam localizar informações, acompanhar prazos, entender serviços e descobrir oportunidades.
@@ -38,7 +36,7 @@ Leia cada grupo da esquerda para a direita: primeiro identifique os códigos dos
 
 ![Exemplo ampliado de como ler o mapa](imagens/mapa-exemplo-leitura.png)
 
-## 3. Exemplo detalhado de leitura do mapa
+## Exemplo detalhado de leitura do mapa
 
 Considere o grupo **“Informação e comunicados”**, na primeira seção do mapa.
 
@@ -48,11 +46,8 @@ Considere o grupo **“Informação e comunicados”**, na primeira seção do m
 4. Isso significa que os três resultados menores ajudam a pessoa a alcançar o objetivo maior. **Não significa** que o primeiro deva ocorrer antes do segundo ou que cada caixa represente uma tela.
 5. A sequência real de interação — por exemplo, abrir a área de avisos, filtrar por assunto e consultar o comunicado — pertence ao **HTA 01**, não ao mapa de objetivos.
 
-### Exemplo de leitura do papel CO
 
-Na mesma seção, a linha CO apresenta objetivos instrumentais ligados a organizar avisos por categoria e público, manter fonte/data/validade e reforçar comunicados nos canais institucionais. Esses objetivos contribuem para o objetivo final **“Divulgar informações corretas e atualizadas”**. Essa linha expressa o ponto de vista do coordenador; não substitui o objetivo do estudante de encontrar e compreender a informação.
-
-## 4. Visão geral: objetivos finais, papéis e HTAs
+## Visão geral: objetivos finais.
 
 | Área temática | Objetivo final | Papel(is) | Relação com HTA |
 |---|---|---|---|
@@ -67,7 +62,7 @@ Na mesma seção, a linha CO apresenta objetivos instrumentais ligados a organiz
 | Projetos, bolsas e oportunidades | Manter vínculo com oportunidades após a formatura | EG | **HTA 03**, como extensão do catálogo para pós-graduação e oportunidades profissionais. |
 | Acessibilidade informacional | Acessar informações com autonomia e legibilidade | EA | Requisito transversal a validar; deve orientar a avaliação de acessibilidade dos sketches/protótipo. |
 
-## 5. Detalhamento por papel
+## Detalhamento por papel
 
 ### CO — Rainer, coordenador
 
