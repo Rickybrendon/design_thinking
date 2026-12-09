@@ -49,12 +49,3 @@ A conversa modelada cobre a entrada no Conecta UFAM, a exploração de avisos, a
 - **Link quebrado:** tentar novamente, abrir conteúdo salvo ou selecionar canal alternativo validado.
 - **Dúvida não resolvida:** ir do guia do serviço para o setor responsável.
 
-## 5.6 Relação com os HTAs
-
-Os HTAs descrevem como a pessoa executa uma tarefa. A MoLIC complementa esse detalhamento mostrando sobre quais assuntos a pessoa e o sistema conversam, quais signos são trocados e como a conversa pode mudar ou se recuperar de uma ruptura. O fluxo abrange os objetivos dos HTAs 01, 02, 04 e 05; o catálogo de oportunidades do HTA 03 é uma cena/área de consulta a ser detalhada no mesmo padrão de conversa.
-
-## Referências
-
-[1] de Paula, M. G.; Barbosa, S. D. J. **MoLIC: A Modeling Language for Interaction as Conversation.** CLIHC, 2005. [PDF](https://www-di.inf.puc-rio.br/~simone/publications/p109-de_paula_CLIHC_2005.pdf).
-
-[2] Sociedade Brasileira de Computação. **Livro dos Tutoriais — Design da Interação Humano-Computador com MoLIC.** XIII Simpósio Brasileiro sobre Fatores Humanos em Sistemas Computacionais, 2014. [PDF](https://comissoes.sbc.org.br/ce-ihc/wp-content/uploads/2018/04/Livro_Tutoriais_IHC2014.pdf).
